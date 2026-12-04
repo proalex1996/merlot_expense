@@ -3,66 +3,354 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 55;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		024233682D412D9FB16897F1 /* TuistAssets+MerlotTrackingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93AB8A88CF38E9A1747BC5C3 /* TuistAssets+MerlotTrackingApp.swift */; };
+		050932E01CAFF802E4379AB8 /* AppToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 713736566E85BC21E56B44F2 /* AppToastView.swift */; };
+		05C8E54717BDD82839C7CF41 /* merlot_tracking_appTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF468069F65748BB5F6175B /* merlot_tracking_appTests.swift */; };
+		0D20173E2454EAD53EFD2370 /* CategoryLocalDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44968A360F94C7545A8634B4 /* CategoryLocalDataSource.swift */; };
+		0D449E9DFDBDDA59CA14E7F4 /* ExpenseCategoryIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24E338F18EC26D85997B6E9 /* ExpenseCategoryIcon.swift */; };
+		0E20668DBC04C5B7587529FA /* TuistStrings+MerlotTrackingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 822EDBD61F5CB42B8E7E9580 /* TuistStrings+MerlotTrackingApp.swift */; };
+		147E17A6D83BAA5D243C1E67 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BCB511294C97BAD60D6567E /* AppConfiguration.swift */; };
+		14E196502BECA291A3F39CD3 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7CB59FC4314ED0A9719FF792 /* Localizable.strings */; };
+		1657FC458CD1C60404647BCF /* ExpensePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B9CC7EAC27604167BF7523 /* ExpensePresenter.swift */; };
+		16B4DBA4B23E6598A6F5DDE0 /* ExpenseRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EAF5D4BAD5924F7FE2B1D97 /* ExpenseRouter.swift */; };
+		19BD8D401FA01D867802100A /* Moya in Frameworks */ = {isa = PBXBuildFile; productRef = DD73D65AEC0D7BC2B499C6E7 /* Moya */; };
+		1CB4C5B3FA1E8F88FF3ED520 /* merlot_tracking_appUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA67762E29342D8D926CA92D /* merlot_tracking_appUITestsLaunchTests.swift */; };
+		1F3C08D329C83FAA93EFB5EB /* ExpenseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 835B0E3B72C5DE109A75B9CD /* ExpenseDTO.swift */; };
+		21256F33DBAEF327C816E3C6 /* Domain.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CFB579DB4987E3E678DEF593 /* Domain.framework */; };
+		21A8FA3EE9E12F71934649AC /* RegisterUserUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BDB7D8161CD6E547FDBB29F /* RegisterUserUseCase.swift */; };
+		232CF88B5338290C85CD79DB /* PersistenceError.swift in Sources */ = {isa = PBXBuildFile; fileRef = B34046C5A0225E39AF02D230 /* PersistenceError.swift */; };
+		2454D3A5E0DEF9B511D66052 /* FetchExpensesUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B69BD19999320A35A9CEB4 /* FetchExpensesUseCase.swift */; };
+		2751FA4715386ABE94CB594C /* RenameCategoryUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6D0884A219A6B105F618AFD /* RenameCategoryUseCaseImpl.swift */; };
+		2E316CB914D7B7F056FCAD3A /* merlot_tracking_appUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8003E7EDC48113CA7B6DEC /* merlot_tracking_appUITests.swift */; };
+		317379631D3EFBB3DF6046AD /* Data.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B4E9F62260D8AC9989393678 /* Data.framework */; };
+		3BA339DB160B85CA52FF26BE /* TuistBundle+MerlotTrackingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84D24D927A8C5C3A163D2151 /* TuistBundle+MerlotTrackingApp.swift */; };
+		3C525D48FC0FDE262D7CE0B0 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08491895226059D5E06744C /* AppCoordinator.swift */; };
+		3CAA9C2FFED3FAEFE6161314 /* ExpenseCategoryDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97ADD5E80FB7B20E5B0A34A4 /* ExpenseCategoryDTO.swift */; };
+		3EC7E2D90476BAAA38CA273D /* Domain.framework in Dependencies */ = {isa = PBXBuildFile; fileRef = CFB579DB4987E3E678DEF593 /* Domain.framework */; };
+		3FEB6D09F3E700F7C59CAA0B /* ExpenseValidationError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C33B87482C1D31903DB6561 /* ExpenseValidationError.swift */; };
+		4128B6A8DDD396CE539076CD /* AppListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E755A277DFBCF5134FDD574F /* AppListView.swift */; };
+		42FFB8070835EB7FAC7C626A /* FetchCategoriesUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF06CAFA61A9DA086AF7ECB /* FetchCategoriesUseCaseImpl.swift */; };
+		4A5EB523CCAEE4A00282A2DA /* ExpenseInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CE7061C0CC266533CB57A3 /* ExpenseInteractor.swift */; };
+		4A8CA841AC84FB521F337120 /* AppFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6FF1CED6E7F4A38E69D1C8 /* AppFormView.swift */; };
+		4C7DE795F3FE9D2CE9D201E4 /* ExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C0B9FC2AADE854EAA121C2 /* ExpenseView.swift */; };
+		4CF297D70DAFFE2AF2DAE58B /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C930AE09803AF6F3E99AB7 /* AuthView.swift */; };
+		58D8D5D76E5F67284B230377 /* AppUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AFE2A498147A6E0F621A4C1 /* AppUser.swift */; };
+		58D9F7317977D59F6D03C5D8 /* RegisterUserUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC24705752665863F0CE5630 /* RegisterUserUseCaseImpl.swift */; };
+		593940E8D134E4C6F5F55D38 /* ExpenseRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414BD34373023E75C076BB71 /* ExpenseRepositoryImpl.swift */; };
+		5C369577F791D0E92FE2B543 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B195E8F20234A407F2886ADB /* NetworkClient.swift */; };
+		5D802FE3B38DBB9E754FCCFC /* ExpenseDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3A9716321C025A2834FB2C /* ExpenseDraft.swift */; };
+		647BD8FEDBFEE031F8948621 /* FetchCategoriesUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = F56C631541BA995826B902D9 /* FetchCategoriesUseCase.swift */; };
+		67728D907EA9F9CFE36AB109 /* LocalizationFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA6E42FFB1C148A2C618BA63 /* LocalizationFormatting.swift */; };
+		68B9B1CE948565F0A4089095 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D86EACBDC06CAABE1A5333 /* AppContainer.swift */; };
+		6A627FBB89915F75B1CB3517 /* AppButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACDC8664C71FCFA052AB014A /* AppButtonStyle.swift */; };
+		6C3E7B60AC5F78C5AC42C8AE /* ExpenseCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C005EC41CA6D1EA9046B4826 /* ExpenseCategory.swift */; };
+		705413CB984380F0B8446A00 /* ExpenseMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 134CA66C87ECF61B9C4C65FF /* ExpenseMapper.swift */; };
+		7394C334AA0A831FA1BB957F /* AppCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02C7F0E6D482A18665044279 /* AppCard.swift */; };
+		790204E89C39C47C96A6CEA4 /* KeychainCredentialsStoreImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECDBF0B845DB4298D9FB718 /* KeychainCredentialsStoreImpl.swift */; };
+		7BA22873E72CC7E9528D252E /* DomainErrorLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 790FC3E682B5668D78E3FC39 /* DomainErrorLocalization.swift */; };
+		7ECD4FAF9EBD5C844B869BB8 /* ExpenseLocalDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCD033775E762DAB7F19A6B4 /* ExpenseLocalDataSource.swift */; };
+		809E32922A2DA638BEE862A4 /* CategoryValidationError.swift in Sources */ = {isa = PBXBuildFile; fileRef = D330E00D9F3734A747944A75 /* CategoryValidationError.swift */; };
+		8499B213574B94D0B593A764 /* AuthProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90282EF5DEA8B8BA9E5ACDA5 /* AuthProtocols.swift */; };
+		8A8A065FF520F834F561B2BC /* ErrorStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F22C95E5D13D92841D122DD /* ErrorStateView.swift */; };
+		8AE6E66EA0B3C71B0CE406C5 /* CredentialsLocalDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 652BC997A0BD5957A7A058F6 /* CredentialsLocalDataSource.swift */; };
+		9E2F16280DF51C15DDEE8CD5 /* ExpenseProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93B59F0594002A3C4CF591BF /* ExpenseProtocols.swift */; };
+		9EA93AE82B9F8B6F618A8F7B /* DeleteExpenseUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = C009B3563C1DF201E634AAE2 /* DeleteExpenseUseCaseImpl.swift */; };
+		9FC3BBEBC341C3E88BBC8994 /* DeleteCategoryUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17A1E957D9F45C0065AAECF9 /* DeleteCategoryUseCaseImpl.swift */; };
+		A3422BD130F9F39A2488EE2B /* CurrencyFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72BCE1C76BAD4D5E35DB2FF1 /* CurrencyFormatter.swift */; };
+		A439D09066D9064D08D7C01E /* FetchExpensesUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE884C345F24D7E0BC46704 /* FetchExpensesUseCaseImpl.swift */; };
+		A60DA06E9656EB974C4D8D13 /* DeleteCategoryUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F3CF064CA294EAAF3268F08 /* DeleteCategoryUseCase.swift */; };
+		AABE935F62E03BC96D9F2387 /* CategoryMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200BF6135D9121066F7F05CF /* CategoryMapper.swift */; };
+		AB3940295765117C7831E783 /* ExpenseCategoryKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = F23A49BBC435A1155373910E /* ExpenseCategoryKind.swift */; };
+		AB5F9021738CFE4219FAE7A3 /* AuthRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B802630CA2DBA1DAB23E859D /* AuthRepository.swift */; };
+		AEA3AAD585DB916A573B8910 /* UserDefaultsExpenseDataSourceImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD9290FBFA8ADEBB00032B4B /* UserDefaultsExpenseDataSourceImpl.swift */; };
+		B0DBA42DB167AB553FE8E644 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60D41A7D4E4AFC011B3ED7D6 /* AppRootView.swift */; };
+		B4914DD594CDB2FBB457871D /* AuthPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E4041F388C0883AF54E251D /* AuthPresenter.swift */; };
+		B4A7DD86FAB89AF96F080C1F /* CategoryRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2848BE50AF41160BBC50DE7F /* CategoryRepositoryImpl.swift */; };
+		B7C313C29E3FD980B69D5C41 /* CreateCategoryUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD7A00710D25AB47E042E110 /* CreateCategoryUseCase.swift */; };
+		B915687DF15427065AD1B0E0 /* SaveExpenseUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01C04E525902EFAC15E87618 /* SaveExpenseUseCaseImpl.swift */; };
+		BAAD862B95EEF23D4C9D9655 /* LoadingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BDC5175F124C382F873ACCA /* LoadingStateView.swift */; };
+		BC40EE576F39E886D4957E19 /* UserDefaultsCategoryDataSourceImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDBDA6BB27B67B1AA8301F0 /* UserDefaultsCategoryDataSourceImpl.swift */; };
+		BF179FE43439D0462F7E7BE4 /* StoredCredentialsDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB639CBE039E2E340DF7AC87 /* StoredCredentialsDTO.swift */; };
+		BFA33903BC60DB9793B33D8B /* MoyaNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDE913F5B9946DE4ED63DB51 /* MoyaNetworkClient.swift */; };
+		C40DF68D3C5609CC11AC33BC /* SaveExpenseUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC4DE92167BACF2252F83C86 /* SaveExpenseUseCase.swift */; };
+		C44015844E9C532C51F2A192 /* LoginUserUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74A23D4717A639C0D33CB74A /* LoginUserUseCaseImpl.swift */; };
+		C5DC8F530CEE128D369F7F09 /* merlot_tracking_appApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D26388D25D11441E9414FE5 /* merlot_tracking_appApp.swift */; };
+		C9EF416FD06BB81D0931934F /* AuthError.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBB1977D63164A43851DAF5C /* AuthError.swift */; };
+		CCE04496EED0467C61A85B90 /* CombineMoya in Frameworks */ = {isa = PBXBuildFile; productRef = 8347B1E429AEF04D4C0D04FF /* CombineMoya */; };
+		CEAF858F42D25C485BF39D75 /* RenameCategoryUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C6344BCFDDAB4FA4B181527 /* RenameCategoryUseCase.swift */; };
+		D6C5487AC4B2FB595FC914F8 /* Expense.swift in Sources */ = {isa = PBXBuildFile; fileRef = 680A251E23C0AE9FBA07AF8B /* Expense.swift */; };
+		DA43BACA534CC387B98CED6F /* CategoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A77B03414D7713035F231D9 /* CategoryRepository.swift */; };
+		DCC407379A25B731DA710F3A /* CreateCategoryUseCaseImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99144EF82EAC287899EBC81 /* CreateCategoryUseCaseImpl.swift */; };
+		E369130D471E3F9E0D2261F2 /* DeleteExpenseUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EEDA6B17C4D69FD58DD5E7F /* DeleteExpenseUseCase.swift */; };
+		E48C855D9670408993E3E61E /* ExpenseRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C206D8D19BF237AD5B7FA9A /* ExpenseRepository.swift */; };
+		E5B903E4DD3B1E0D9165144C /* LoginUserUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71976EA2B0CCF3D000D7A1B6 /* LoginUserUseCase.swift */; };
+		E7E19DF6E8E07DE3B72EFD27 /* AppTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 594EAD9EE33A5F3AF00ABC83 /* AppTextFieldStyle.swift */; };
+		E9402F0D05EFCD1ABC01739C /* AuthInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EBCE5527C39FEDE83B4E6B6 /* AuthInteractor.swift */; };
+		EC3267B0B81278E3DBB88A76 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA33831F862984A8F5D22745 /* AppColors.swift */; };
+		F065C55EC35C07BC40DA353F /* AuthRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = EED9A8C6D1B825AB9C656412 /* AuthRepositoryImpl.swift */; };
+		F783E20F2374646368D45835 /* AuthRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FF3B22BB169BDD4DDC02DE9 /* AuthRouter.swift */; };
+		FB4EF6020FF52CEA00708D9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 995711D2DC408784398211F4 /* Assets.xcassets */; };
+		FBAE303F25EAFAAD2F056303 /* AuthInputField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CDF7AD3F03D2513E3E7EF0F /* AuthInputField.swift */; };
+		FDD716BA968C4BA7217D786D /* InlineErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBF9FA30411207FC00AF8B2F /* InlineErrorView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
-		A586B14430BE822500116BD4 /* PBXContainerItemProxy */ = {
+		3D7421D547D19A7C03ECE1C5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = A586B12E30BE822400116BD4 /* Project object */;
+			containerPortal = 82F7297980E20087A15CCE06 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = A586B13530BE822400116BD4;
+			remoteGlobalIDString = BB9E67818C9880CA628BA0CF;
+			remoteInfo = Domain;
+		};
+		3F254EEA710260FADAD20BA9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 82F7297980E20087A15CCE06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCC7E3BB1F97D25CA579C40E;
+			remoteInfo = Data;
+		};
+		7A640D39324B5E326F2227E2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 82F7297980E20087A15CCE06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCC7E3BB1F97D25CA579C40E;
+			remoteInfo = Data;
+		};
+		826E9E41D456054BFA2C7A2B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 82F7297980E20087A15CCE06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A9A985707D1FF19B22697F6B;
 			remoteInfo = merlot_tracking_app;
 		};
-		A586B14E30BE822500116BD4 /* PBXContainerItemProxy */ = {
+		B5A3BB0674BDD6F92770170F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = A586B12E30BE822400116BD4 /* Project object */;
+			containerPortal = 82F7297980E20087A15CCE06 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = A586B13530BE822400116BD4;
+			remoteGlobalIDString = A9A985707D1FF19B22697F6B;
 			remoteInfo = merlot_tracking_app;
+		};
+		EC09E9C683B85BC8B8FBCA27 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 82F7297980E20087A15CCE06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB9E67818C9880CA628BA0CF;
+			remoteInfo = Domain;
+		};
+		FF28A02AA77A3873F455F309 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 82F7297980E20087A15CCE06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB9E67818C9880CA628BA0CF;
+			remoteInfo = Domain;
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		994AA55961B894F682DF1820 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9E07DD48E41A1F363C35E8D4 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC9991A34643F24D76F13F37 /* Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 8;
+			dstSubfolderSpec = 16;
+			files = (
+				3EC7E2D90476BAAA38CA273D /* Domain.framework in Dependencies */,
+			);
+			name = Dependencies;
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		EF579DD7A7F220E18761866D /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F81149F6179D5232E244EEB6 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE93AF74276241F61B8806FC /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		A586B13630BE822400116BD4 /* merlot_tracking_app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = merlot_tracking_app.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A586B14330BE822500116BD4 /* merlot_tracking_appTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = merlot_tracking_appTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		A586B14D30BE822500116BD4 /* merlot_tracking_appUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = merlot_tracking_appUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		01C04E525902EFAC15E87618 /* SaveExpenseUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveExpenseUseCaseImpl.swift; sourceTree = "<group>"; };
+		02C7F0E6D482A18665044279 /* AppCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCard.swift; sourceTree = "<group>"; };
+		07C930AE09803AF6F3E99AB7 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		0C33B87482C1D31903DB6561 /* ExpenseValidationError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseValidationError.swift; sourceTree = "<group>"; };
+		0F3CF064CA294EAAF3268F08 /* DeleteCategoryUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteCategoryUseCase.swift; sourceTree = "<group>"; };
+		134CA66C87ECF61B9C4C65FF /* ExpenseMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseMapper.swift; sourceTree = "<group>"; };
+		17A1E957D9F45C0065AAECF9 /* DeleteCategoryUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteCategoryUseCaseImpl.swift; sourceTree = "<group>"; };
+		1BDC5175F124C382F873ACCA /* LoadingStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingStateView.swift; sourceTree = "<group>"; };
+		200BF6135D9121066F7F05CF /* CategoryMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryMapper.swift; sourceTree = "<group>"; };
+		21B69BD19999320A35A9CEB4 /* FetchExpensesUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchExpensesUseCase.swift; sourceTree = "<group>"; };
+		2848BE50AF41160BBC50DE7F /* CategoryRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryRepositoryImpl.swift; sourceTree = "<group>"; };
+		2AF06CAFA61A9DA086AF7ECB /* FetchCategoriesUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchCategoriesUseCaseImpl.swift; sourceTree = "<group>"; };
+		2F22C95E5D13D92841D122DD /* ErrorStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorStateView.swift; sourceTree = "<group>"; };
+		33C0B9FC2AADE854EAA121C2 /* ExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseView.swift; sourceTree = "<group>"; };
+		3A3A9716321C025A2834FB2C /* ExpenseDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseDraft.swift; sourceTree = "<group>"; };
+		3C6344BCFDDAB4FA4B181527 /* RenameCategoryUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenameCategoryUseCase.swift; sourceTree = "<group>"; };
+		3E2E7B82B2CEF58F6F8FE97A /* Release-Staging.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release-Staging.xcconfig"; sourceTree = "<group>"; };
+		414BD34373023E75C076BB71 /* ExpenseRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseRepositoryImpl.swift; sourceTree = "<group>"; };
+		43696EEA7D6EB05FC31353C5 /* Release-Development.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release-Development.xcconfig"; sourceTree = "<group>"; };
+		44968A360F94C7545A8634B4 /* CategoryLocalDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryLocalDataSource.swift; sourceTree = "<group>"; };
+		47D86EACBDC06CAABE1A5333 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		4BCB511294C97BAD60D6567E /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		4D26388D25D11441E9414FE5 /* merlot_tracking_appApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = merlot_tracking_appApp.swift; sourceTree = "<group>"; };
+		4EEDA6B17C4D69FD58DD5E7F /* DeleteExpenseUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteExpenseUseCase.swift; sourceTree = "<group>"; };
+		594EAD9EE33A5F3AF00ABC83 /* AppTextFieldStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTextFieldStyle.swift; sourceTree = "<group>"; };
+		5AE884C345F24D7E0BC46704 /* FetchExpensesUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchExpensesUseCaseImpl.swift; sourceTree = "<group>"; };
+		5E4041F388C0883AF54E251D /* AuthPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthPresenter.swift; sourceTree = "<group>"; };
+		5EBCE5527C39FEDE83B4E6B6 /* AuthInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthInteractor.swift; sourceTree = "<group>"; };
+		60D41A7D4E4AFC011B3ED7D6 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		61B14B72FC3B6C6FCAB11054 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		652BC997A0BD5957A7A058F6 /* CredentialsLocalDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CredentialsLocalDataSource.swift; sourceTree = "<group>"; };
+		680A251E23C0AE9FBA07AF8B /* Expense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expense.swift; sourceTree = "<group>"; };
+		6A77B03414D7713035F231D9 /* CategoryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryRepository.swift; sourceTree = "<group>"; };
+		6EAF5D4BAD5924F7FE2B1D97 /* ExpenseRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseRouter.swift; sourceTree = "<group>"; };
+		6ECDBF0B845DB4298D9FB718 /* KeychainCredentialsStoreImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainCredentialsStoreImpl.swift; sourceTree = "<group>"; };
+		6F4DD3680CB720BA404B29EB /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = vi.lproj/Localizable.strings; sourceTree = "<group>"; };
+		6FF3B22BB169BDD4DDC02DE9 /* AuthRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRouter.swift; sourceTree = "<group>"; };
+		713736566E85BC21E56B44F2 /* AppToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppToastView.swift; sourceTree = "<group>"; };
+		71976EA2B0CCF3D000D7A1B6 /* LoginUserUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginUserUseCase.swift; sourceTree = "<group>"; };
+		72BCE1C76BAD4D5E35DB2FF1 /* CurrencyFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyFormatter.swift; sourceTree = "<group>"; };
+		74A23D4717A639C0D33CB74A /* LoginUserUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginUserUseCaseImpl.swift; sourceTree = "<group>"; };
+		790FC3E682B5668D78E3FC39 /* DomainErrorLocalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainErrorLocalization.swift; sourceTree = "<group>"; };
+		7AF468069F65748BB5F6175B /* merlot_tracking_appTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = merlot_tracking_appTests.swift; sourceTree = "<group>"; };
+		7C206D8D19BF237AD5B7FA9A /* ExpenseRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseRepository.swift; sourceTree = "<group>"; };
+		7CDF7AD3F03D2513E3E7EF0F /* AuthInputField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthInputField.swift; sourceTree = "<group>"; };
+		822EDBD61F5CB42B8E7E9580 /* TuistStrings+MerlotTrackingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistStrings+MerlotTrackingApp.swift"; sourceTree = "<group>"; };
+		835B0E3B72C5DE109A75B9CD /* ExpenseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseDTO.swift; sourceTree = "<group>"; };
+		84D24D927A8C5C3A163D2151 /* TuistBundle+MerlotTrackingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+MerlotTrackingApp.swift"; sourceTree = "<group>"; };
+		8646B2A5A04B5A8527B1469A /* Debug-Production.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Debug-Production.xcconfig"; sourceTree = "<group>"; };
+		8BDB7D8161CD6E547FDBB29F /* RegisterUserUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterUserUseCase.swift; sourceTree = "<group>"; };
+		8E061210082B48E9698C1193 /* merlot_tracking_app-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "merlot_tracking_app-Info.plist"; sourceTree = "<group>"; };
+		90282EF5DEA8B8BA9E5ACDA5 /* AuthProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthProtocols.swift; sourceTree = "<group>"; };
+		93AB8A88CF38E9A1747BC5C3 /* TuistAssets+MerlotTrackingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistAssets+MerlotTrackingApp.swift"; sourceTree = "<group>"; };
+		93B59F0594002A3C4CF591BF /* ExpenseProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseProtocols.swift; sourceTree = "<group>"; };
+		96C34FCBFC797605EA482B8B /* Data-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Data-Info.plist"; sourceTree = "<group>"; };
+		97ADD5E80FB7B20E5B0A34A4 /* ExpenseCategoryDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseCategoryDTO.swift; sourceTree = "<group>"; };
+		995711D2DC408784398211F4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9AFE2A498147A6E0F621A4C1 /* AppUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUser.swift; sourceTree = "<group>"; };
+		A6577270FFD725785BC359B7 /* Debug-Development.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Debug-Development.xcconfig"; sourceTree = "<group>"; };
+		AB8003E7EDC48113CA7B6DEC /* merlot_tracking_appUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = merlot_tracking_appUITests.swift; sourceTree = "<group>"; };
+		ACDC8664C71FCFA052AB014A /* AppButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppButtonStyle.swift; sourceTree = "<group>"; };
+		ADDBDA6BB27B67B1AA8301F0 /* UserDefaultsCategoryDataSourceImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsCategoryDataSourceImpl.swift; sourceTree = "<group>"; };
+		AF42A4CAB8AA1F642C0AAF17 /* merlot_tracking_appUITests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "merlot_tracking_appUITests-Info.plist"; sourceTree = "<group>"; };
+		B195E8F20234A407F2886ADB /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		B34046C5A0225E39AF02D230 /* PersistenceError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceError.swift; sourceTree = "<group>"; };
+		B3411F2F83877B8B49280C9D /* Release-Production.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release-Production.xcconfig"; sourceTree = "<group>"; };
+		B4E9F62260D8AC9989393678 /* Data.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Data.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B802630CA2DBA1DAB23E859D /* AuthRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRepository.swift; sourceTree = "<group>"; };
+		C005EC41CA6D1EA9046B4826 /* ExpenseCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseCategory.swift; sourceTree = "<group>"; };
+		C009B3563C1DF201E634AAE2 /* DeleteExpenseUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteExpenseUseCaseImpl.swift; sourceTree = "<group>"; };
+		C4B9CC7EAC27604167BF7523 /* ExpensePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpensePresenter.swift; sourceTree = "<group>"; };
+		CA67762E29342D8D926CA92D /* merlot_tracking_appUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = merlot_tracking_appUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		CB582F50D62D91B0485C76A2 /* merlot_tracking_appUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = merlot_tracking_appUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC24705752665863F0CE5630 /* RegisterUserUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterUserUseCaseImpl.swift; sourceTree = "<group>"; };
+		CD7A00710D25AB47E042E110 /* CreateCategoryUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateCategoryUseCase.swift; sourceTree = "<group>"; };
+		CD9290FBFA8ADEBB00032B4B /* UserDefaultsExpenseDataSourceImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsExpenseDataSourceImpl.swift; sourceTree = "<group>"; };
+		CDDC33A3D78D13970A49A1AD /* Domain-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Domain-Info.plist"; sourceTree = "<group>"; };
+		CFB579DB4987E3E678DEF593 /* Domain.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Domain.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D330E00D9F3734A747944A75 /* CategoryValidationError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryValidationError.swift; sourceTree = "<group>"; };
+		D42499B42B4CDB8C107DFB9E /* merlot_tracking_appTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "merlot_tracking_appTests-Info.plist"; sourceTree = "<group>"; };
+		E2CE7061C0CC266533CB57A3 /* ExpenseInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseInteractor.swift; sourceTree = "<group>"; };
+		E6D0884A219A6B105F618AFD /* RenameCategoryUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenameCategoryUseCaseImpl.swift; sourceTree = "<group>"; };
+		E755A277DFBCF5134FDD574F /* AppListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppListView.swift; sourceTree = "<group>"; };
+		EA33831F862984A8F5D22745 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		EA6E42FFB1C148A2C618BA63 /* LocalizationFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationFormatting.swift; sourceTree = "<group>"; };
+		EBB1977D63164A43851DAF5C /* AuthError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthError.swift; sourceTree = "<group>"; };
+		EC4DE92167BACF2252F83C86 /* SaveExpenseUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveExpenseUseCase.swift; sourceTree = "<group>"; };
+		EE6FF1CED6E7F4A38E69D1C8 /* AppFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFormView.swift; sourceTree = "<group>"; };
+		EED9A8C6D1B825AB9C656412 /* AuthRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRepositoryImpl.swift; sourceTree = "<group>"; };
+		EF69722695671ABB6AE606AF /* Debug-Staging.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Debug-Staging.xcconfig"; sourceTree = "<group>"; };
+		F08491895226059D5E06744C /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		F23A49BBC435A1155373910E /* ExpenseCategoryKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseCategoryKind.swift; sourceTree = "<group>"; };
+		F24E338F18EC26D85997B6E9 /* ExpenseCategoryIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseCategoryIcon.swift; sourceTree = "<group>"; };
+		F49A5FA2982F6BA1DF3B0A86 /* merlot_tracking_app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = merlot_tracking_app.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F56C631541BA995826B902D9 /* FetchCategoriesUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchCategoriesUseCase.swift; sourceTree = "<group>"; };
+		F99144EF82EAC287899EBC81 /* CreateCategoryUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateCategoryUseCaseImpl.swift; sourceTree = "<group>"; };
+		FB639CBE039E2E340DF7AC87 /* StoredCredentialsDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoredCredentialsDTO.swift; sourceTree = "<group>"; };
+		FBF9FA30411207FC00AF8B2F /* InlineErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InlineErrorView.swift; sourceTree = "<group>"; };
+		FCD033775E762DAB7F19A6B4 /* ExpenseLocalDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseLocalDataSource.swift; sourceTree = "<group>"; };
+		FDE913F5B9946DE4ED63DB51 /* MoyaNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoyaNetworkClient.swift; sourceTree = "<group>"; };
+		FEFA373BF6E17EFFBCEC48B7 /* merlot_tracking_appTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = merlot_tracking_appTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		A586B13830BE822400116BD4 /* merlot_tracking_app */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = merlot_tracking_app;
-			sourceTree = "<group>";
-		};
-		A586B14630BE822500116BD4 /* merlot_tracking_appTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = merlot_tracking_appTests;
-			sourceTree = "<group>";
-		};
-		A586B15030BE822500116BD4 /* merlot_tracking_appUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = merlot_tracking_appUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
 /* Begin PBXFrameworksBuildPhase section */
-		A586B13330BE822400116BD4 /* Frameworks */ = {
+		0AB416FB9809424710024694 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A586B14030BE822500116BD4 /* Frameworks */ = {
+		9912397C00BB540674AB723D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A586B14A30BE822500116BD4 /* Frameworks */ = {
+		9E16D2FFF28E576BEC475AF0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B693174F3F57899EB3E5C8C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				317379631D3EFBB3DF6046AD /* Data.framework in Frameworks */,
+				21256F33DBAEF327C816E3C6 /* Domain.framework in Frameworks */,
+				CCE04496EED0467C61A85B90 /* CombineMoya in Frameworks */,
+				19BD8D401FA01D867802100A /* Moya in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BA0E7AB0B177886E5F8C16E2 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -72,157 +360,620 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		A586B12D30BE822400116BD4 = {
+		11627822447B743CBF9CEE83 /* Configuration */ = {
 			isa = PBXGroup;
 			children = (
-				A586B13830BE822400116BD4 /* merlot_tracking_app */,
-				A586B14630BE822500116BD4 /* merlot_tracking_appTests */,
-				A586B15030BE822500116BD4 /* merlot_tracking_appUITests */,
-				A586B13730BE822400116BD4 /* Products */,
+				4BCB511294C97BAD60D6567E /* AppConfiguration.swift */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		1193BCB10E412250FBF029BB /* InfoPlists */ = {
+			isa = PBXGroup;
+			children = (
+				96C34FCBFC797605EA482B8B /* Data-Info.plist */,
+				CDDC33A3D78D13970A49A1AD /* Domain-Info.plist */,
+				8E061210082B48E9698C1193 /* merlot_tracking_app-Info.plist */,
+				D42499B42B4CDB8C107DFB9E /* merlot_tracking_appTests-Info.plist */,
+				AF42A4CAB8AA1F642C0AAF17 /* merlot_tracking_appUITests-Info.plist */,
+			);
+			path = InfoPlists;
+			sourceTree = "<group>";
+		};
+		11E9ED75F3E5D371BA5D1CF6 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				1564935DF2CC74895BA79298 /* Authentication */,
+				1B2E6C975F0967FE2F72335E /* Expenses */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		1564935DF2CC74895BA79298 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				EED9A8C6D1B825AB9C656412 /* AuthRepositoryImpl.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		1A1CB27B7EFD6A2D5207EFDF /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				7CB59FC4314ED0A9719FF792 /* Localizable.strings */,
+				790FC3E682B5668D78E3FC39 /* DomainErrorLocalization.swift */,
+				EA6E42FFB1C148A2C618BA63 /* LocalizationFormatting.swift */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		1B2E6C975F0967FE2F72335E /* Expenses */ = {
+			isa = PBXGroup;
+			children = (
+				2848BE50AF41160BBC50DE7F /* CategoryRepositoryImpl.swift */,
+				414BD34373023E75C076BB71 /* ExpenseRepositoryImpl.swift */,
+			);
+			path = Expenses;
+			sourceTree = "<group>";
+		};
+		1BD3322D106C4854C796FA5D /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				5EBCE5527C39FEDE83B4E6B6 /* AuthInteractor.swift */,
+				5E4041F388C0883AF54E251D /* AuthPresenter.swift */,
+				90282EF5DEA8B8BA9E5ACDA5 /* AuthProtocols.swift */,
+				6FF3B22BB169BDD4DDC02DE9 /* AuthRouter.swift */,
+				07C930AE09803AF6F3E99AB7 /* AuthView.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		1F7B352CBCCFF7559CC33381 /* Local */ = {
+			isa = PBXGroup;
+			children = (
+				BE11EFB0112CE18DA2C04EA7 /* Authentication */,
+				671E2370FA6DA236211931DF /* Expenses */,
+			);
+			path = Local;
+			sourceTree = "<group>";
+		};
+		2590A675965BB665CFE5B42D /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				2DB400D70070CB6760BC7FC2 /* Composition */,
+				60D41A7D4E4AFC011B3ED7D6 /* AppRootView.swift */,
+				4D26388D25D11441E9414FE5 /* merlot_tracking_appApp.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		2A51AB3FD5499F1AADEB4595 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				93AB8A88CF38E9A1747BC5C3 /* TuistAssets+MerlotTrackingApp.swift */,
+				84D24D927A8C5C3A163D2151 /* TuistBundle+MerlotTrackingApp.swift */,
+				822EDBD61F5CB42B8E7E9580 /* TuistStrings+MerlotTrackingApp.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		2DB400D70070CB6760BC7FC2 /* Composition */ = {
+			isa = PBXGroup;
+			children = (
+				47D86EACBDC06CAABE1A5333 /* AppContainer.swift */,
+				F08491895226059D5E06744C /* AppCoordinator.swift */,
+			);
+			path = Composition;
+			sourceTree = "<group>";
+		};
+		2E14306BF6EA7BA2585695A2 /* Expenses */ = {
+			isa = PBXGroup;
+			children = (
+				E2CE7061C0CC266533CB57A3 /* ExpenseInteractor.swift */,
+				C4B9CC7EAC27604167BF7523 /* ExpensePresenter.swift */,
+				93B59F0594002A3C4CF591BF /* ExpenseProtocols.swift */,
+				6EAF5D4BAD5924F7FE2B1D97 /* ExpenseRouter.swift */,
+				33C0B9FC2AADE854EAA121C2 /* ExpenseView.swift */,
+			);
+			path = Expenses;
+			sourceTree = "<group>";
+		};
+		3EB55AF42DA804E0474A19E3 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				FFC8E404254AFC6834D4F572 /* Views */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		411B17392B2C838932A79A2A = {
+			isa = PBXGroup;
+			children = (
+				E6C5395D732A8A8616108334 /* Products */,
+				A38CA1D572EE9101D712647A /* Project */,
 			);
 			sourceTree = "<group>";
 		};
-		A586B13730BE822400116BD4 /* Products */ = {
+		49AF79EEEA18F131A80D3F9F /* Responses */ = {
 			isa = PBXGroup;
 			children = (
-				A586B13630BE822400116BD4 /* merlot_tracking_app.app */,
-				A586B14330BE822500116BD4 /* merlot_tracking_appTests.xctest */,
-				A586B14D30BE822500116BD4 /* merlot_tracking_appUITests.xctest */,
+				97ADD5E80FB7B20E5B0A34A4 /* ExpenseCategoryDTO.swift */,
+				835B0E3B72C5DE109A75B9CD /* ExpenseDTO.swift */,
+				FB639CBE039E2E340DF7AC87 /* StoredCredentialsDTO.swift */,
+			);
+			path = Responses;
+			sourceTree = "<group>";
+		};
+		4AB5B1210C5723AC569D35B7 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				FDE913F5B9946DE4ED63DB51 /* MoyaNetworkClient.swift */,
+				B195E8F20234A407F2886ADB /* NetworkClient.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		4B3CB8F92DE4EF23E273B3E7 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				9AFE2A498147A6E0F621A4C1 /* AppUser.swift */,
+				680A251E23C0AE9FBA07AF8B /* Expense.swift */,
+				C005EC41CA6D1EA9046B4826 /* ExpenseCategory.swift */,
+				F23A49BBC435A1155373910E /* ExpenseCategoryKind.swift */,
+				3A3A9716321C025A2834FB2C /* ExpenseDraft.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		6115FFA61E9AD42B67F95DE1 /* merlot_tracking_appUITests */ = {
+			isa = PBXGroup;
+			children = (
+				AB8003E7EDC48113CA7B6DEC /* merlot_tracking_appUITests.swift */,
+				CA67762E29342D8D926CA92D /* merlot_tracking_appUITestsLaunchTests.swift */,
+			);
+			path = merlot_tracking_appUITests;
+			sourceTree = "<group>";
+		};
+		671E2370FA6DA236211931DF /* Expenses */ = {
+			isa = PBXGroup;
+			children = (
+				44968A360F94C7545A8634B4 /* CategoryLocalDataSource.swift */,
+				FCD033775E762DAB7F19A6B4 /* ExpenseLocalDataSource.swift */,
+				ADDBDA6BB27B67B1AA8301F0 /* UserDefaultsCategoryDataSourceImpl.swift */,
+				CD9290FBFA8ADEBB00032B4B /* UserDefaultsExpenseDataSourceImpl.swift */,
+			);
+			path = Expenses;
+			sourceTree = "<group>";
+		};
+		9939CE6B0F4CE6936F133737 /* merlot_tracking_appTests */ = {
+			isa = PBXGroup;
+			children = (
+				7AF468069F65748BB5F6175B /* merlot_tracking_appTests.swift */,
+			);
+			path = merlot_tracking_appTests;
+			sourceTree = "<group>";
+		};
+		9D651E8BE7EC7A4153B2E963 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				EBB1977D63164A43851DAF5C /* AuthError.swift */,
+				B802630CA2DBA1DAB23E859D /* AuthRepository.swift */,
+				6A77B03414D7713035F231D9 /* CategoryRepository.swift */,
+				7C206D8D19BF237AD5B7FA9A /* ExpenseRepository.swift */,
+				B34046C5A0225E39AF02D230 /* PersistenceError.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		9F098A8F604CA17F340C20F7 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				E616E363E82A81E916E96089 /* DataSources */,
+				FF09E4253F6C5F3432F8BDF7 /* DTOs */,
+				AD238EE0F1F8B2345B89C833 /* Mappers */,
+				11E9ED75F3E5D371BA5D1CF6 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		A38CA1D572EE9101D712647A /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				CB9A59D4949AC6FE4C3F9EBF /* Configs */,
+				DFD825B3B912C27BD56320F0 /* Derived */,
+				B42F21A319B3B7FD9DDF0499 /* merlot_tracking_app */,
+				9939CE6B0F4CE6936F133737 /* merlot_tracking_appTests */,
+				6115FFA61E9AD42B67F95DE1 /* merlot_tracking_appUITests */,
+			);
+			name = Project;
+			sourceTree = "<group>";
+		};
+		A5ECC5D6310018623C425543 /* UIComponents */ = {
+			isa = PBXGroup;
+			children = (
+				ACDC8664C71FCFA052AB014A /* AppButtonStyle.swift */,
+				02C7F0E6D482A18665044279 /* AppCard.swift */,
+				EE6FF1CED6E7F4A38E69D1C8 /* AppFormView.swift */,
+				E755A277DFBCF5134FDD574F /* AppListView.swift */,
+				594EAD9EE33A5F3AF00ABC83 /* AppTextFieldStyle.swift */,
+				713736566E85BC21E56B44F2 /* AppToastView.swift */,
+				7CDF7AD3F03D2513E3E7EF0F /* AuthInputField.swift */,
+				2F22C95E5D13D92841D122DD /* ErrorStateView.swift */,
+				FBF9FA30411207FC00AF8B2F /* InlineErrorView.swift */,
+				1BDC5175F124C382F873ACCA /* LoadingStateView.swift */,
+			);
+			path = UIComponents;
+			sourceTree = "<group>";
+		};
+		AB3FED7591365C2E5704C715 /* BusinessComponents */ = {
+			isa = PBXGroup;
+			children = (
+				F24E338F18EC26D85997B6E9 /* ExpenseCategoryIcon.swift */,
+			);
+			path = BusinessComponents;
+			sourceTree = "<group>";
+		};
+		AD238EE0F1F8B2345B89C833 /* Mappers */ = {
+			isa = PBXGroup;
+			children = (
+				200BF6135D9121066F7F05CF /* CategoryMapper.swift */,
+				134CA66C87ECF61B9C4C65FF /* ExpenseMapper.swift */,
+			);
+			path = Mappers;
+			sourceTree = "<group>";
+		};
+		AF5B0DC495530453547AB898 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				EA33831F862984A8F5D22745 /* AppColors.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		B42F21A319B3B7FD9DDF0499 /* merlot_tracking_app */ = {
+			isa = PBXGroup;
+			children = (
+				2590A675965BB665CFE5B42D /* Application */,
+				CC529B97907EE7EC5A0DB925 /* Core */,
+				9F098A8F604CA17F340C20F7 /* Data */,
+				F75957C04B5D5CFF5F303F72 /* Domain */,
+				CC99AE0788B09A5211DE3CD5 /* Presentation */,
+				3EB55AF42DA804E0474A19E3 /* Shared */,
+			);
+			path = merlot_tracking_app;
+			sourceTree = "<group>";
+		};
+		BE11EFB0112CE18DA2C04EA7 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				652BC997A0BD5957A7A058F6 /* CredentialsLocalDataSource.swift */,
+				6ECDBF0B845DB4298D9FB718 /* KeychainCredentialsStoreImpl.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		C933C232EAC889B0C0471B55 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				D330E00D9F3734A747944A75 /* CategoryValidationError.swift */,
+				CD7A00710D25AB47E042E110 /* CreateCategoryUseCase.swift */,
+				F99144EF82EAC287899EBC81 /* CreateCategoryUseCaseImpl.swift */,
+				0F3CF064CA294EAAF3268F08 /* DeleteCategoryUseCase.swift */,
+				17A1E957D9F45C0065AAECF9 /* DeleteCategoryUseCaseImpl.swift */,
+				4EEDA6B17C4D69FD58DD5E7F /* DeleteExpenseUseCase.swift */,
+				C009B3563C1DF201E634AAE2 /* DeleteExpenseUseCaseImpl.swift */,
+				0C33B87482C1D31903DB6561 /* ExpenseValidationError.swift */,
+				F56C631541BA995826B902D9 /* FetchCategoriesUseCase.swift */,
+				2AF06CAFA61A9DA086AF7ECB /* FetchCategoriesUseCaseImpl.swift */,
+				21B69BD19999320A35A9CEB4 /* FetchExpensesUseCase.swift */,
+				5AE884C345F24D7E0BC46704 /* FetchExpensesUseCaseImpl.swift */,
+				71976EA2B0CCF3D000D7A1B6 /* LoginUserUseCase.swift */,
+				74A23D4717A639C0D33CB74A /* LoginUserUseCaseImpl.swift */,
+				8BDB7D8161CD6E547FDBB29F /* RegisterUserUseCase.swift */,
+				CC24705752665863F0CE5630 /* RegisterUserUseCaseImpl.swift */,
+				3C6344BCFDDAB4FA4B181527 /* RenameCategoryUseCase.swift */,
+				E6D0884A219A6B105F618AFD /* RenameCategoryUseCaseImpl.swift */,
+				EC4DE92167BACF2252F83C86 /* SaveExpenseUseCase.swift */,
+				01C04E525902EFAC15E87618 /* SaveExpenseUseCaseImpl.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		CB9A59D4949AC6FE4C3F9EBF /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				A6577270FFD725785BC359B7 /* Debug-Development.xcconfig */,
+				8646B2A5A04B5A8527B1469A /* Debug-Production.xcconfig */,
+				EF69722695671ABB6AE606AF /* Debug-Staging.xcconfig */,
+				43696EEA7D6EB05FC31353C5 /* Release-Development.xcconfig */,
+				B3411F2F83877B8B49280C9D /* Release-Production.xcconfig */,
+				3E2E7B82B2CEF58F6F8FE97A /* Release-Staging.xcconfig */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		CC529B97907EE7EC5A0DB925 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D7712B2276E9618956280364 /* Assets */,
+				11627822447B743CBF9CEE83 /* Configuration */,
+				AF5B0DC495530453547AB898 /* DesignSystem */,
+				FF32178577EEC93649DA504E /* Formatting */,
+				1A1CB27B7EFD6A2D5207EFDF /* Localization */,
+				4AB5B1210C5723AC569D35B7 /* Network */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		CC99AE0788B09A5211DE3CD5 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				1BD3322D106C4854C796FA5D /* Authentication */,
+				2E14306BF6EA7BA2585695A2 /* Expenses */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		D7712B2276E9618956280364 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				995711D2DC408784398211F4 /* Assets.xcassets */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		DFD825B3B912C27BD56320F0 /* Derived */ = {
+			isa = PBXGroup;
+			children = (
+				1193BCB10E412250FBF029BB /* InfoPlists */,
+				2A51AB3FD5499F1AADEB4595 /* Sources */,
+			);
+			path = Derived;
+			sourceTree = "<group>";
+		};
+		E616E363E82A81E916E96089 /* DataSources */ = {
+			isa = PBXGroup;
+			children = (
+				1F7B352CBCCFF7559CC33381 /* Local */,
+			);
+			path = DataSources;
+			sourceTree = "<group>";
+		};
+		E6C5395D732A8A8616108334 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B4E9F62260D8AC9989393678 /* Data.framework */,
+				CFB579DB4987E3E678DEF593 /* Domain.framework */,
+				F49A5FA2982F6BA1DF3B0A86 /* merlot_tracking_app.app */,
+				FEFA373BF6E17EFFBCEC48B7 /* merlot_tracking_appTests.xctest */,
+				CB582F50D62D91B0485C76A2 /* merlot_tracking_appUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F75957C04B5D5CFF5F303F72 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				4B3CB8F92DE4EF23E273B3E7 /* Entities */,
+				9D651E8BE7EC7A4153B2E963 /* Repositories */,
+				C933C232EAC889B0C0471B55 /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		FF09E4253F6C5F3432F8BDF7 /* DTOs */ = {
+			isa = PBXGroup;
+			children = (
+				49AF79EEEA18F131A80D3F9F /* Responses */,
+			);
+			path = DTOs;
+			sourceTree = "<group>";
+		};
+		FF32178577EEC93649DA504E /* Formatting */ = {
+			isa = PBXGroup;
+			children = (
+				72BCE1C76BAD4D5E35DB2FF1 /* CurrencyFormatter.swift */,
+			);
+			path = Formatting;
+			sourceTree = "<group>";
+		};
+		FFC8E404254AFC6834D4F572 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AB3FED7591365C2E5704C715 /* BusinessComponents */,
+				A5ECC5D6310018623C425543 /* UIComponents */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A586B13530BE822400116BD4 /* merlot_tracking_app */ = {
+		108241A7060E9BE4951B75EE /* merlot_tracking_appUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A586B15730BE822500116BD4 /* Build configuration list for PBXNativeTarget "merlot_tracking_app" */;
+			buildConfigurationList = A096724885257AD99A610337 /* Build configuration list for PBXNativeTarget "merlot_tracking_appUITests" */;
 			buildPhases = (
-				A586B13230BE822400116BD4 /* Sources */,
-				A586B13330BE822400116BD4 /* Frameworks */,
-				A586B13430BE822400116BD4 /* Resources */,
+				64D2ED6C0D026C8C829B0C59 /* Sources */,
+				A2B01B9C83C206CE924D761B /* Resources */,
+				0AB416FB9809424710024694 /* Frameworks */,
+				F81149F6179D5232E244EEB6 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				A586B13830BE822400116BD4 /* merlot_tracking_app */,
-			);
-			name = merlot_tracking_app;
-			packageProductDependencies = (
-			);
-			productName = merlot_tracking_app;
-			productReference = A586B13630BE822400116BD4 /* merlot_tracking_app.app */;
-			productType = "com.apple.product-type.application";
-		};
-		A586B14230BE822500116BD4 /* merlot_tracking_appTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = A586B15A30BE822500116BD4 /* Build configuration list for PBXNativeTarget "merlot_tracking_appTests" */;
-			buildPhases = (
-				A586B13F30BE822500116BD4 /* Sources */,
-				A586B14030BE822500116BD4 /* Frameworks */,
-				A586B14130BE822500116BD4 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				A586B14530BE822500116BD4 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				A586B14630BE822500116BD4 /* merlot_tracking_appTests */,
-			);
-			name = merlot_tracking_appTests;
-			packageProductDependencies = (
-			);
-			productName = merlot_tracking_appTests;
-			productReference = A586B14330BE822500116BD4 /* merlot_tracking_appTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		A586B14C30BE822500116BD4 /* merlot_tracking_appUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = A586B15D30BE822500116BD4 /* Build configuration list for PBXNativeTarget "merlot_tracking_appUITests" */;
-			buildPhases = (
-				A586B14930BE822500116BD4 /* Sources */,
-				A586B14A30BE822500116BD4 /* Frameworks */,
-				A586B14B30BE822500116BD4 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				A586B14F30BE822500116BD4 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				A586B15030BE822500116BD4 /* merlot_tracking_appUITests */,
+				8D8C7AAD97AA8EF2B4E9870A /* PBXTargetDependency */,
 			);
 			name = merlot_tracking_appUITests;
 			packageProductDependencies = (
 			);
 			productName = merlot_tracking_appUITests;
-			productReference = A586B14D30BE822500116BD4 /* merlot_tracking_appUITests.xctest */;
+			productReference = CB582F50D62D91B0485C76A2 /* merlot_tracking_appUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A9A985707D1FF19B22697F6B /* merlot_tracking_app */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE863A100274A5C1D838E06A /* Build configuration list for PBXNativeTarget "merlot_tracking_app" */;
+			buildPhases = (
+				B58BF4979FA85F5F32902DBA /* Sources */,
+				07ABFA77D4FAED5513107985 /* Resources */,
+				B693174F3F57899EB3E5C8C4 /* Frameworks */,
+				FE93AF74276241F61B8806FC /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC090763FF0AB9E24E48A299 /* PBXTargetDependency */,
+				0A4BEF0FFC1FA5B098C8F4EB /* PBXTargetDependency */,
+			);
+			name = merlot_tracking_app;
+			packageProductDependencies = (
+				8347B1E429AEF04D4C0D04FF /* CombineMoya */,
+				DD73D65AEC0D7BC2B499C6E7 /* Moya */,
+			);
+			productName = merlot_tracking_app;
+			productReference = F49A5FA2982F6BA1DF3B0A86 /* merlot_tracking_app.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB9E67818C9880CA628BA0CF /* Domain */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE8C724DEB7FABDA5189A45C /* Build configuration list for PBXNativeTarget "Domain" */;
+			buildPhases = (
+				9C319A5EF813D371C9722C9C /* Sources */,
+				70F5E1B4D4091FDBAA1DE841 /* Resources */,
+				BA0E7AB0B177886E5F8C16E2 /* Frameworks */,
+				EF579DD7A7F220E18761866D /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Domain;
+			packageProductDependencies = (
+			);
+			productName = Domain;
+			productReference = CFB579DB4987E3E678DEF593 /* Domain.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		CA46C4FCB9666C3A9D87B4CC /* merlot_tracking_appTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DD682F409776DC211C08F86 /* Build configuration list for PBXNativeTarget "merlot_tracking_appTests" */;
+			buildPhases = (
+				452504296C46DF874A3F5C44 /* Sources */,
+				454A9C2A83195857A02580FF /* Resources */,
+				9912397C00BB540674AB723D /* Frameworks */,
+				9E07DD48E41A1F363C35E8D4 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4FC9D24611D38D8CE000EA1C /* PBXTargetDependency */,
+				604C66E85206DB57A0A8B62E /* PBXTargetDependency */,
+				5A588116FB85E16A4302139B /* PBXTargetDependency */,
+			);
+			name = merlot_tracking_appTests;
+			packageProductDependencies = (
+			);
+			productName = merlot_tracking_appTests;
+			productReference = FEFA373BF6E17EFFBCEC48B7 /* merlot_tracking_appTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CCC7E3BB1F97D25CA579C40E /* Data */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8CCF7D74498BA483BDFDA9E4 /* Build configuration list for PBXNativeTarget "Data" */;
+			buildPhases = (
+				FA2E1E9D38C0CA5A22C9BE0C /* Sources */,
+				170F556AFC3A67A8D7CB5EEF /* Resources */,
+				9E16D2FFF28E576BEC475AF0 /* Frameworks */,
+				994AA55961B894F682DF1820 /* Embed Frameworks */,
+				DC9991A34643F24D76F13F37 /* Dependencies */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B240E1C0E2A37590F65EC37F /* PBXTargetDependency */,
+			);
+			name = Data;
+			packageProductDependencies = (
+			);
+			productName = Data;
+			productReference = B4E9F62260D8AC9989393678 /* Data.framework */;
+			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		A586B12E30BE822400116BD4 /* Project object */ = {
+		82F7297980E20087A15CCE06 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2630;
-				LastUpgradeCheck = 2630;
+				BuildIndependentTargetsInParallel = YES;
+				ORGANIZATIONNAME = Tteam;
 				TargetAttributes = {
-					A586B13530BE822400116BD4 = {
-						CreatedOnToolsVersion = 26.3;
+					108241A7060E9BE4951B75EE = {
+						TestTargetID = A9A985707D1FF19B22697F6B;
 					};
-					A586B14230BE822500116BD4 = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = A586B13530BE822400116BD4;
-					};
-					A586B14C30BE822500116BD4 = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = A586B13530BE822400116BD4;
+					CA46C4FCB9666C3A9D87B4CC = {
+						TestTargetID = A9A985707D1FF19B22697F6B;
 					};
 				};
 			};
-			buildConfigurationList = A586B13130BE822400116BD4 /* Build configuration list for PBXProject "merlot_tracking_app" */;
+			buildConfigurationList = EC46DFA2CAFA940938C0FACC /* Build configuration list for PBXProject "merlot_tracking_app" */;
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
+				vi,
 			);
-			mainGroup = A586B12D30BE822400116BD4;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
-			productRefGroup = A586B13730BE822400116BD4 /* Products */;
+			mainGroup = 411B17392B2C838932A79A2A;
+			packageReferences = (
+				A0B199A2D60885D7A2E75C79 /* XCRemoteSwiftPackageReference "Moya" */,
+			);
+			productRefGroup = E6C5395D732A8A8616108334 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A586B13530BE822400116BD4 /* merlot_tracking_app */,
-				A586B14230BE822500116BD4 /* merlot_tracking_appTests */,
-				A586B14C30BE822500116BD4 /* merlot_tracking_appUITests */,
+				CCC7E3BB1F97D25CA579C40E /* Data */,
+				BB9E67818C9880CA628BA0CF /* Domain */,
+				A9A985707D1FF19B22697F6B /* merlot_tracking_app */,
+				CA46C4FCB9666C3A9D87B4CC /* merlot_tracking_appTests */,
+				108241A7060E9BE4951B75EE /* merlot_tracking_appUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		A586B13430BE822400116BD4 /* Resources */ = {
+		07ABFA77D4FAED5513107985 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB4EF6020FF52CEA00708D9F /* Assets.xcassets in Resources */,
+				14E196502BECA291A3F39CD3 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		170F556AFC3A67A8D7CB5EEF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A586B14130BE822500116BD4 /* Resources */ = {
+		454A9C2A83195857A02580FF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A586B14B30BE822500116BD4 /* Resources */ = {
+		70F5E1B4D4091FDBAA1DE841 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2B01B9C83C206CE924D761B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -232,51 +983,500 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		A586B13230BE822400116BD4 /* Sources */ = {
+		452504296C46DF874A3F5C44 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				05C8E54717BDD82839C7CF41 /* merlot_tracking_appTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A586B13F30BE822500116BD4 /* Sources */ = {
+		64D2ED6C0D026C8C829B0C59 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2E316CB914D7B7F056FCAD3A /* merlot_tracking_appUITests.swift in Sources */,
+				1CB4C5B3FA1E8F88FF3ED520 /* merlot_tracking_appUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A586B14930BE822500116BD4 /* Sources */ = {
+		9C319A5EF813D371C9722C9C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				58D8D5D76E5F67284B230377 /* AppUser.swift in Sources */,
+				D6C5487AC4B2FB595FC914F8 /* Expense.swift in Sources */,
+				6C3E7B60AC5F78C5AC42C8AE /* ExpenseCategory.swift in Sources */,
+				AB3940295765117C7831E783 /* ExpenseCategoryKind.swift in Sources */,
+				5D802FE3B38DBB9E754FCCFC /* ExpenseDraft.swift in Sources */,
+				C9EF416FD06BB81D0931934F /* AuthError.swift in Sources */,
+				AB5F9021738CFE4219FAE7A3 /* AuthRepository.swift in Sources */,
+				DA43BACA534CC387B98CED6F /* CategoryRepository.swift in Sources */,
+				E48C855D9670408993E3E61E /* ExpenseRepository.swift in Sources */,
+				232CF88B5338290C85CD79DB /* PersistenceError.swift in Sources */,
+				809E32922A2DA638BEE862A4 /* CategoryValidationError.swift in Sources */,
+				B7C313C29E3FD980B69D5C41 /* CreateCategoryUseCase.swift in Sources */,
+				DCC407379A25B731DA710F3A /* CreateCategoryUseCaseImpl.swift in Sources */,
+				A60DA06E9656EB974C4D8D13 /* DeleteCategoryUseCase.swift in Sources */,
+				9FC3BBEBC341C3E88BBC8994 /* DeleteCategoryUseCaseImpl.swift in Sources */,
+				E369130D471E3F9E0D2261F2 /* DeleteExpenseUseCase.swift in Sources */,
+				9EA93AE82B9F8B6F618A8F7B /* DeleteExpenseUseCaseImpl.swift in Sources */,
+				3FEB6D09F3E700F7C59CAA0B /* ExpenseValidationError.swift in Sources */,
+				647BD8FEDBFEE031F8948621 /* FetchCategoriesUseCase.swift in Sources */,
+				42FFB8070835EB7FAC7C626A /* FetchCategoriesUseCaseImpl.swift in Sources */,
+				2454D3A5E0DEF9B511D66052 /* FetchExpensesUseCase.swift in Sources */,
+				A439D09066D9064D08D7C01E /* FetchExpensesUseCaseImpl.swift in Sources */,
+				E5B903E4DD3B1E0D9165144C /* LoginUserUseCase.swift in Sources */,
+				C44015844E9C532C51F2A192 /* LoginUserUseCaseImpl.swift in Sources */,
+				21A8FA3EE9E12F71934649AC /* RegisterUserUseCase.swift in Sources */,
+				58D9F7317977D59F6D03C5D8 /* RegisterUserUseCaseImpl.swift in Sources */,
+				CEAF858F42D25C485BF39D75 /* RenameCategoryUseCase.swift in Sources */,
+				2751FA4715386ABE94CB594C /* RenameCategoryUseCaseImpl.swift in Sources */,
+				C40DF68D3C5609CC11AC33BC /* SaveExpenseUseCase.swift in Sources */,
+				B915687DF15427065AD1B0E0 /* SaveExpenseUseCaseImpl.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B58BF4979FA85F5F32902DBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				024233682D412D9FB16897F1 /* TuistAssets+MerlotTrackingApp.swift in Sources */,
+				3BA339DB160B85CA52FF26BE /* TuistBundle+MerlotTrackingApp.swift in Sources */,
+				0E20668DBC04C5B7587529FA /* TuistStrings+MerlotTrackingApp.swift in Sources */,
+				B0DBA42DB167AB553FE8E644 /* AppRootView.swift in Sources */,
+				68B9B1CE948565F0A4089095 /* AppContainer.swift in Sources */,
+				3C525D48FC0FDE262D7CE0B0 /* AppCoordinator.swift in Sources */,
+				C5DC8F530CEE128D369F7F09 /* merlot_tracking_appApp.swift in Sources */,
+				147E17A6D83BAA5D243C1E67 /* AppConfiguration.swift in Sources */,
+				EC3267B0B81278E3DBB88A76 /* AppColors.swift in Sources */,
+				A3422BD130F9F39A2488EE2B /* CurrencyFormatter.swift in Sources */,
+				7BA22873E72CC7E9528D252E /* DomainErrorLocalization.swift in Sources */,
+				67728D907EA9F9CFE36AB109 /* LocalizationFormatting.swift in Sources */,
+				BFA33903BC60DB9793B33D8B /* MoyaNetworkClient.swift in Sources */,
+				5C369577F791D0E92FE2B543 /* NetworkClient.swift in Sources */,
+				E9402F0D05EFCD1ABC01739C /* AuthInteractor.swift in Sources */,
+				B4914DD594CDB2FBB457871D /* AuthPresenter.swift in Sources */,
+				8499B213574B94D0B593A764 /* AuthProtocols.swift in Sources */,
+				F783E20F2374646368D45835 /* AuthRouter.swift in Sources */,
+				4CF297D70DAFFE2AF2DAE58B /* AuthView.swift in Sources */,
+				4A5EB523CCAEE4A00282A2DA /* ExpenseInteractor.swift in Sources */,
+				1657FC458CD1C60404647BCF /* ExpensePresenter.swift in Sources */,
+				9E2F16280DF51C15DDEE8CD5 /* ExpenseProtocols.swift in Sources */,
+				16B4DBA4B23E6598A6F5DDE0 /* ExpenseRouter.swift in Sources */,
+				4C7DE795F3FE9D2CE9D201E4 /* ExpenseView.swift in Sources */,
+				0D449E9DFDBDDA59CA14E7F4 /* ExpenseCategoryIcon.swift in Sources */,
+				6A627FBB89915F75B1CB3517 /* AppButtonStyle.swift in Sources */,
+				7394C334AA0A831FA1BB957F /* AppCard.swift in Sources */,
+				4A8CA841AC84FB521F337120 /* AppFormView.swift in Sources */,
+				4128B6A8DDD396CE539076CD /* AppListView.swift in Sources */,
+				E7E19DF6E8E07DE3B72EFD27 /* AppTextFieldStyle.swift in Sources */,
+				050932E01CAFF802E4379AB8 /* AppToastView.swift in Sources */,
+				FBAE303F25EAFAAD2F056303 /* AuthInputField.swift in Sources */,
+				8A8A065FF520F834F561B2BC /* ErrorStateView.swift in Sources */,
+				FDD716BA968C4BA7217D786D /* InlineErrorView.swift in Sources */,
+				BAAD862B95EEF23D4C9D9655 /* LoadingStateView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA2E1E9D38C0CA5A22C9BE0C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CAA9C2FFED3FAEFE6161314 /* ExpenseCategoryDTO.swift in Sources */,
+				1F3C08D329C83FAA93EFB5EB /* ExpenseDTO.swift in Sources */,
+				BF179FE43439D0462F7E7BE4 /* StoredCredentialsDTO.swift in Sources */,
+				8AE6E66EA0B3C71B0CE406C5 /* CredentialsLocalDataSource.swift in Sources */,
+				790204E89C39C47C96A6CEA4 /* KeychainCredentialsStoreImpl.swift in Sources */,
+				0D20173E2454EAD53EFD2370 /* CategoryLocalDataSource.swift in Sources */,
+				7ECD4FAF9EBD5C844B869BB8 /* ExpenseLocalDataSource.swift in Sources */,
+				BC40EE576F39E886D4957E19 /* UserDefaultsCategoryDataSourceImpl.swift in Sources */,
+				AEA3AAD585DB916A573B8910 /* UserDefaultsExpenseDataSourceImpl.swift in Sources */,
+				AABE935F62E03BC96D9F2387 /* CategoryMapper.swift in Sources */,
+				705413CB984380F0B8446A00 /* ExpenseMapper.swift in Sources */,
+				F065C55EC35C07BC40DA353F /* AuthRepositoryImpl.swift in Sources */,
+				B4A7DD86FAB89AF96F080C1F /* CategoryRepositoryImpl.swift in Sources */,
+				593940E8D134E4C6F5F55D38 /* ExpenseRepositoryImpl.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		A586B14530BE822500116BD4 /* PBXTargetDependency */ = {
+		0A4BEF0FFC1FA5B098C8F4EB /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = A586B13530BE822400116BD4 /* merlot_tracking_app */;
-			targetProxy = A586B14430BE822500116BD4 /* PBXContainerItemProxy */;
+			name = Domain;
+			target = BB9E67818C9880CA628BA0CF /* Domain */;
+			targetProxy = EC09E9C683B85BC8B8FBCA27 /* PBXContainerItemProxy */;
 		};
-		A586B14F30BE822500116BD4 /* PBXTargetDependency */ = {
+		4FC9D24611D38D8CE000EA1C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = A586B13530BE822400116BD4 /* merlot_tracking_app */;
-			targetProxy = A586B14E30BE822500116BD4 /* PBXContainerItemProxy */;
+			name = Data;
+			target = CCC7E3BB1F97D25CA579C40E /* Data */;
+			targetProxy = 7A640D39324B5E326F2227E2 /* PBXContainerItemProxy */;
+		};
+		5A588116FB85E16A4302139B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = merlot_tracking_app;
+			target = A9A985707D1FF19B22697F6B /* merlot_tracking_app */;
+			targetProxy = B5A3BB0674BDD6F92770170F /* PBXContainerItemProxy */;
+		};
+		604C66E85206DB57A0A8B62E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Domain;
+			target = BB9E67818C9880CA628BA0CF /* Domain */;
+			targetProxy = 3D7421D547D19A7C03ECE1C5 /* PBXContainerItemProxy */;
+		};
+		8D8C7AAD97AA8EF2B4E9870A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = merlot_tracking_app;
+			target = A9A985707D1FF19B22697F6B /* merlot_tracking_app */;
+			targetProxy = 826E9E41D456054BFA2C7A2B /* PBXContainerItemProxy */;
+		};
+		B240E1C0E2A37590F65EC37F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Domain;
+			target = BB9E67818C9880CA628BA0CF /* Domain */;
+			targetProxy = FF28A02AA77A3873F455F309 /* PBXContainerItemProxy */;
+		};
+		DC090763FF0AB9E24E48A299 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Data;
+			target = CCC7E3BB1F97D25CA579C40E /* Data */;
+			targetProxy = 3F254EEA710260FADAD20BA9 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
+/* Begin PBXVariantGroup section */
+		7CB59FC4314ED0A9719FF792 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				61B14B72FC3B6C6FCAB11054 /* en */,
+				6F4DD3680CB720BA404B29EB /* vi */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
-		A586B15530BE822500116BD4 /* Debug */ = {
+		0674623CD1AC89099E0581CE /* Release-Production */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_app-Info.plist";
+				INFOPLIST_KEY_API_BASE_URL = "$(API_BASE_URL)";
+				INFOPLIST_KEY_APP_ENVIRONMENT = "$(APP_ENVIRONMENT)";
+				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = merlot_tracking_app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-Production";
+		};
+		0A444DB27A8DDD1525114DA1 /* Debug-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appTests";
+				PRODUCT_NAME = merlot_tracking_appTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/merlot_tracking_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/merlot_tracking_app";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Debug-Development";
+		};
+		13489DD1C12975B1DCEBA0A6 /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Domain-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-domain";
+				PRODUCT_NAME = Domain;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Debug-Staging";
+		};
+		1C6A7F2645350A047A1F8242 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_app-Info.plist";
+				INFOPLIST_KEY_API_BASE_URL = "$(API_BASE_URL)";
+				INFOPLIST_KEY_APP_ENVIRONMENT = "$(APP_ENVIRONMENT)";
+				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = merlot_tracking_app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		23914262EAB82AD604B139C0 /* Release-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Domain-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-domain";
+				PRODUCT_NAME = Domain;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Release-Staging";
+		};
+		43BC54896AE3EEC64C964380 /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appUITests";
+				PRODUCT_NAME = merlot_tracking_appUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Debug-Staging";
+		};
+		4AABCB223EFC87A1446B3855 /* Release-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appTests";
+				PRODUCT_NAME = merlot_tracking_appTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/merlot_tracking_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/merlot_tracking_app";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Release-Staging";
+		};
+		4DEF5606AB3F9D75017C1F97 /* Debug-Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Domain-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-domain";
+				PRODUCT_NAME = Domain;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Debug-Production";
+		};
+		588D7088F729E65025857E2A /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_app-Info.plist";
+				INFOPLIST_KEY_API_BASE_URL = "$(API_BASE_URL)";
+				INFOPLIST_KEY_APP_ENVIRONMENT = "$(APP_ENVIRONMENT)";
+				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = merlot_tracking_app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-Staging";
+		};
+		658A6293E5146BE80AAF8D79 /* Debug-Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A6577270FFD725785BC359B7 /* Debug-Development.xcconfig */;
+			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -303,11 +1503,11 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
@@ -322,24 +1522,215 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
-			name = Debug;
+			name = "Debug-Development";
 		};
-		A586B15630BE822500116BD4 /* Release */ = {
+		6E1415D9FEE764B858918D68 /* Release-Production */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appUITests";
+				PRODUCT_NAME = merlot_tracking_appUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Release-Production";
+		};
+		7E23F6AB93DC41F9E5D8C1CF /* Debug-Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appUITests";
+				PRODUCT_NAME = merlot_tracking_appUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Debug-Production";
+		};
+		8FE54DFFE74BA118716DDEDB /* Release-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_app-Info.plist";
+				INFOPLIST_KEY_API_BASE_URL = "$(API_BASE_URL)";
+				INFOPLIST_KEY_APP_ENVIRONMENT = "$(APP_ENVIRONMENT)";
+				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = merlot_tracking_app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-Development";
+		};
+		9C016413B2DC5D2F0553EEAA /* Release-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appTests";
+				PRODUCT_NAME = merlot_tracking_appTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/merlot_tracking_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/merlot_tracking_app";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Release-Development";
+		};
+		9E55C0D24F28756CF5A2D9B2 /* Debug-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Domain-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-domain";
+				PRODUCT_NAME = Domain;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Debug-Development";
+		};
+		A3689CDC2211D86B282A2A14 /* Debug-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appUITests";
+				PRODUCT_NAME = merlot_tracking_appUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Debug-Development";
+		};
+		A7565FD41A0081C0823973E8 /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EF69722695671ABB6AE606AF /* Debug-Staging.xcconfig */;
+			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -366,11 +1757,178 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-Staging";
+		};
+		A97B10A79B7C20B9B9B24218 /* Debug-Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_app-Info.plist";
+				INFOPLIST_KEY_API_BASE_URL = "$(API_BASE_URL)";
+				INFOPLIST_KEY_APP_ENVIRONMENT = "$(APP_ENVIRONMENT)";
+				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = merlot_tracking_app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-Production";
+		};
+		AE23DC2C2491D543DFC77DF2 /* Release-Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appTests";
+				PRODUCT_NAME = merlot_tracking_appTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/merlot_tracking_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/merlot_tracking_app";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Release-Production";
+		};
+		B431795DFC9E5FABBC11EBEE /* Release-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_app-Info.plist";
+				INFOPLIST_KEY_API_BASE_URL = "$(API_BASE_URL)";
+				INFOPLIST_KEY_APP_ENVIRONMENT = "$(APP_ENVIRONMENT)";
+				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = merlot_tracking_app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-Staging";
+		};
+		B46C29FFF26611B4D405D707 /* Release-Production */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B3411F2F83877B8B49280C9D /* Release-Production.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -379,197 +1937,769 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_COMPILATION_MODE = wholemodule;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 			};
-			name = Release;
+			name = "Release-Production";
 		};
-		A586B15830BE822500116BD4 /* Debug */ = {
+		B64ED8033518DC6418F74445 /* Release-Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Domain-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-domain";
+				PRODUCT_NAME = Domain;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Release-Production";
+		};
+		B6F7146E03BD7D5C12B7AE1D /* Debug-Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appTests";
+				PRODUCT_NAME = merlot_tracking_appTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/merlot_tracking_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/merlot_tracking_app";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Debug-Production";
+		};
+		C21BE84CE3624FCDF457A91A /* Release-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Data-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-data";
+				PRODUCT_NAME = Data;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Release-Staging";
+		};
+		C2780E50417693C8267FF75E /* Release-Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 43696EEA7D6EB05FC31353C5 /* Release-Development.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = "Release-Development";
+		};
+		C7A9E0A81856BEFB539EFD66 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_app-Info.plist";
+				INFOPLIST_KEY_API_BASE_URL = "$(API_BASE_URL)";
+				INFOPLIST_KEY_APP_ENVIRONMENT = "$(APP_ENVIRONMENT)";
+				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-app";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = merlot_tracking_app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D2628910671A9AAA24261204 /* Release-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appUITests";
+				PRODUCT_NAME = merlot_tracking_appUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Release-Staging";
+		};
+		D2CCCD52519E58B3102261AE /* Debug-Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Data-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-data";
+				PRODUCT_NAME = Data;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Debug-Staging";
+		};
+		D356A264A28F921DA25A7408 /* Release-Staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3E2E7B82B2CEF58F6F8FE97A /* Release-Staging.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = "Release-Staging";
+		};
+		D4866B061DD1E8F5AB9625DE /* Release-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Data-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-data";
+				PRODUCT_NAME = Data;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Release-Development";
+		};
+		DFC2A795940B2BEFAEA73F10 /* Debug-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Data-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-data";
+				PRODUCT_NAME = Data;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Debug-Development";
+		};
+		E2B77B313D70B7592260C683 /* Debug-Production */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8646B2A5A04B5A8527B1469A /* Debug-Production.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
-			name = Debug;
+			name = "Debug-Production";
 		};
-		A586B15930BE822500116BD4 /* Release */ = {
+		E442DAD657BE765731141688 /* Release-Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Data-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-data";
+				PRODUCT_NAME = Data;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Release-Production";
+		};
+		ED3BD90590A111262E9C3A35 /* Release-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appUITests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appUITests";
+				PRODUCT_NAME = merlot_tracking_appUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = merlot_tracking_app;
+			};
+			name = "Release-Development";
+		};
+		EF637D06E2852099784DCC1D /* Release-Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Domain-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-domain";
+				PRODUCT_NAME = Domain;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = "Release-Development";
+		};
+		F8C988769853130F3F50C310 /* Debug-Development */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_app-Info.plist";
+				INFOPLIST_KEY_API_BASE_URL = "$(API_BASE_URL)";
+				INFOPLIST_KEY_APP_ENVIRONMENT = "$(APP_ENVIRONMENT)";
+				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-app";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = merlot_tracking_app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
-			name = Release;
+			name = "Debug-Development";
 		};
-		A586B15B30BE822500116BD4 /* Debug */ = {
+		F94AE7403C5A1CB68CD48C9A /* Debug-Staging */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/merlot_tracking_appTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				PRODUCT_NAME = merlot_tracking_appTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/merlot_tracking_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/merlot_tracking_app";
-			};
-			name = Debug;
-		};
-		A586B15C30BE822500116BD4 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/merlot_tracking_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/merlot_tracking_app";
-			};
-			name = Release;
-		};
-		A586B15E30BE822500116BD4 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = merlot_tracking_app;
 			};
-			name = Debug;
+			name = "Debug-Staging";
 		};
-		A586B15F30BE822500116BD4 /* Release */ = {
+		F9C69643ED0C153DFB38437A /* Debug-Production */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_IDENTITY = "";
 				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-appUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/Data-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Tteam.merlot-tracking-data";
+				PRODUCT_NAME = Data;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = merlot_tracking_app;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = "Debug-Production";
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A586B13130BE822400116BD4 /* Build configuration list for PBXProject "merlot_tracking_app" */ = {
+		4DD682F409776DC211C08F86 /* Build configuration list for PBXNativeTarget "merlot_tracking_appTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A586B15530BE822500116BD4 /* Debug */,
-				A586B15630BE822500116BD4 /* Release */,
+				0A444DB27A8DDD1525114DA1 /* Debug-Development */,
+				B6F7146E03BD7D5C12B7AE1D /* Debug-Production */,
+				F94AE7403C5A1CB68CD48C9A /* Debug-Staging */,
+				9C016413B2DC5D2F0553EEAA /* Release-Development */,
+				AE23DC2C2491D543DFC77DF2 /* Release-Production */,
+				4AABCB223EFC87A1446B3855 /* Release-Staging */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = "Debug-Development";
 		};
-		A586B15730BE822500116BD4 /* Build configuration list for PBXNativeTarget "merlot_tracking_app" */ = {
+		8CCF7D74498BA483BDFDA9E4 /* Build configuration list for PBXNativeTarget "Data" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A586B15830BE822500116BD4 /* Debug */,
-				A586B15930BE822500116BD4 /* Release */,
+				DFC2A795940B2BEFAEA73F10 /* Debug-Development */,
+				F9C69643ED0C153DFB38437A /* Debug-Production */,
+				D2CCCD52519E58B3102261AE /* Debug-Staging */,
+				D4866B061DD1E8F5AB9625DE /* Release-Development */,
+				E442DAD657BE765731141688 /* Release-Production */,
+				C21BE84CE3624FCDF457A91A /* Release-Staging */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = "Debug-Development";
 		};
-		A586B15A30BE822500116BD4 /* Build configuration list for PBXNativeTarget "merlot_tracking_appTests" */ = {
+		A096724885257AD99A610337 /* Build configuration list for PBXNativeTarget "merlot_tracking_appUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A586B15B30BE822500116BD4 /* Debug */,
-				A586B15C30BE822500116BD4 /* Release */,
+				A3689CDC2211D86B282A2A14 /* Debug-Development */,
+				7E23F6AB93DC41F9E5D8C1CF /* Debug-Production */,
+				43BC54896AE3EEC64C964380 /* Debug-Staging */,
+				ED3BD90590A111262E9C3A35 /* Release-Development */,
+				6E1415D9FEE764B858918D68 /* Release-Production */,
+				D2628910671A9AAA24261204 /* Release-Staging */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = "Debug-Development";
 		};
-		A586B15D30BE822500116BD4 /* Build configuration list for PBXNativeTarget "merlot_tracking_appUITests" */ = {
+		EC46DFA2CAFA940938C0FACC /* Build configuration list for PBXProject "merlot_tracking_app" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A586B15E30BE822500116BD4 /* Debug */,
-				A586B15F30BE822500116BD4 /* Release */,
+				658A6293E5146BE80AAF8D79 /* Debug-Development */,
+				E2B77B313D70B7592260C683 /* Debug-Production */,
+				A7565FD41A0081C0823973E8 /* Debug-Staging */,
+				C2780E50417693C8267FF75E /* Release-Development */,
+				B46C29FFF26611B4D405D707 /* Release-Production */,
+				D356A264A28F921DA25A7408 /* Release-Staging */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = "Debug-Development";
+		};
+		EE8C724DEB7FABDA5189A45C /* Build configuration list for PBXNativeTarget "Domain" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E55C0D24F28756CF5A2D9B2 /* Debug-Development */,
+				4DEF5606AB3F9D75017C1F97 /* Debug-Production */,
+				13489DD1C12975B1DCEBA0A6 /* Debug-Staging */,
+				EF637D06E2852099784DCC1D /* Release-Development */,
+				B64ED8033518DC6418F74445 /* Release-Production */,
+				23914262EAB82AD604B139C0 /* Release-Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Debug-Development";
+		};
+		FE863A100274A5C1D838E06A /* Build configuration list for PBXNativeTarget "merlot_tracking_app" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C6A7F2645350A047A1F8242 /* Debug */,
+				F8C988769853130F3F50C310 /* Debug-Development */,
+				A97B10A79B7C20B9B9B24218 /* Debug-Production */,
+				588D7088F729E65025857E2A /* Debug-Staging */,
+				C7A9E0A81856BEFB539EFD66 /* Release */,
+				8FE54DFFE74BA118716DDEDB /* Release-Development */,
+				0674623CD1AC89099E0581CE /* Release-Production */,
+				B431795DFC9E5FABBC11EBEE /* Release-Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Debug-Development";
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A0B199A2D60885D7A2E75C79 /* XCRemoteSwiftPackageReference "Moya" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Moya/Moya.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 15.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8347B1E429AEF04D4C0D04FF /* CombineMoya */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CombineMoya;
+		};
+		DD73D65AEC0D7BC2B499C6E7 /* Moya */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Moya;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = A586B12E30BE822400116BD4 /* Project object */;
+	rootObject = 82F7297980E20087A15CCE06 /* Project object */;
 }

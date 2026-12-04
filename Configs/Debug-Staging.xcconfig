@@ -1,0 +1,6 @@
+#include "Base.xcconfig"
+APP_ENVIRONMENT = staging
+APP_DISPLAY_NAME = Merlot Staging
+APP_BUNDLE_ID = com.Tteam.merlot-tracking-app.staging
+API_BASE_URL = https:/$()/staging-api.example.invalid
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) STAGING

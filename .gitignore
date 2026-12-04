@@ -1,0 +1,12 @@
+### Tuist generated files ###
+Derived/
+Tuist/.build/
+Tuist/Dependencies/
+*.xcodeproj/
+*.xcworkspace/
+
+### Xcode user data ###
+xcuserdata/
+
+### macOS metadata ###
+.DS_Store

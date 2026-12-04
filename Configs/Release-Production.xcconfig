@@ -1,0 +1,6 @@
+#include "Base.xcconfig"
+APP_ENVIRONMENT = production
+APP_DISPLAY_NAME = Merlot
+APP_BUNDLE_ID = com.Tteam.merlot-tracking-app
+API_BASE_URL = https:/$()/api.example.invalid
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) PRODUCTION

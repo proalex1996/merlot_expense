@@ -24,11 +24,12 @@ final class merlot_tracking_appUITests: XCTestCase {
 
     @MainActor
     func testExample() throws {
-        // UI tests must launch the application that they test.
         let app = XCUIApplication()
+        app.launchArguments = ["--ui-test-logout"]
         app.launch()
 
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
+        XCTAssertTrue(app.staticTexts["auth.title"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["auth.submit"].exists)
     }
 
     @MainActor
@@ -38,4 +39,5 @@ final class merlot_tracking_appUITests: XCTestCase {
             XCUIApplication().launch()
         }
     }
+
 }
