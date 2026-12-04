@@ -12,7 +12,7 @@ let project = Project(
     ],
     settings: .settings(
         base: [
-            "IPHONEOS_DEPLOYMENT_TARGET": "26.2",
+            "IPHONEOS_DEPLOYMENT_TARGET": "18.4",
             "SWIFT_VERSION": "5.0",
             "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
             "SWIFT_EMIT_LOC_STRINGS": "YES",

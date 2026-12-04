@@ -209,7 +209,13 @@ final class ExpensePresenter: ObservableObject, ExpenseInteractorOutput {
     private func loadDraft(from expense: Expense) {
         draftTitle = expense.title
         draftDate = expense.date
-        draftAmountText = NSDecimalNumber(decimal: expense.amount).stringValue
+        let rawAmount = NSDecimalNumber(decimal: expense.amount).stringValue
+        var amount = expense.amount
+        var wholeAmount = Decimal.zero
+        NSDecimalRound(&wholeAmount, &amount, 0, .down)
+        draftAmountText = expense.amount == wholeAmount
+            ? CurrencyFormatter.editingString(from: rawAmount)
+            : rawAmount
         draftCategoryID = expense.category.id
         draftLocation = expense.location
         draftNotes = expense.notes

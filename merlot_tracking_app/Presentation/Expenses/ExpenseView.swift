@@ -680,7 +680,7 @@ struct ExpenseView: View {
                 TextField(MerlotTrackingAppStrings.Expenses.titleField, text: $presenter.draftTitle)
                     .textFieldStyle(AppTextFieldStyle())
                     .accessibilityIdentifier("expense.titleField")
-                TextField(MerlotTrackingAppStrings.Expenses.amount, text: $presenter.draftAmountText)
+                TextField(MerlotTrackingAppStrings.Expenses.amount, text: amountBinding)
                     .textFieldStyle(AppTextFieldStyle())
                     .keyboardType(.numberPad)
                     .accessibilityIdentifier("expense.amountField")
@@ -707,6 +707,13 @@ struct ExpenseView: View {
                     .textFieldStyle(AppTextFieldStyle())
             }
         }
+    }
+
+    private var amountBinding: Binding<String> {
+        Binding(
+            get: { presenter.draftAmountText },
+            set: { presenter.draftAmountText = CurrencyFormatter.editingString(from: $0) }
+        )
     }
 
 }

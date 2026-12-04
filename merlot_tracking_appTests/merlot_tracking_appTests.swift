@@ -15,10 +15,21 @@ struct merlot_tracking_appTests {
     @Test
     func currencyFormatterParsesOnlyPositiveIntegerDigits() {
         #expect(CurrencyFormatter.amount(from: "125000") == 125_000)
+        #expect(CurrencyFormatter.amount(from: "125.000") == 125_000)
+        #expect(CurrencyFormatter.amount(from: "125,000") == 125_000)
 
         for input in ["0", "12.34", "12,34", "-125000", "$125,000 VND", "12 500", "12a", ""] {
             #expect(CurrencyFormatter.amount(from: input) == nil, "Unexpected amount for \(input.debugDescription)")
         }
+    }
+
+    @Test
+    func currencyFormatterGroupsDigitsForAmountEditing() {
+        #expect(CurrencyFormatter.editingString(from: "125000") == "125.000")
+        #expect(CurrencyFormatter.editingString(from: "1.250.000") == "1.250.000")
+        #expect(CurrencyFormatter.editingString(from: "000125") == "125")
+        #expect(CurrencyFormatter.editingString(from: "12a5") == "125")
+        #expect(CurrencyFormatter.editingString(from: "") == "")
     }
 
     @Test

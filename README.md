@@ -4,9 +4,9 @@ Merlot is a local-first iOS app for tracking personal expenses. It is built with
 
 The assignment does not require a deployed backend. Authentication, expenses, and categories currently use local storage. A Moya/Combine network adapter is present for future integrations, but the app's current user flows do not use it.
 
-## Verified toolchain
+## Platform and toolchain
 
-The current project was generated and tested with Xcode 26.3, Tuist 4.218.7, and the iOS 26.3.1 Simulator runtime. The project deployment target is iOS 26.2 and the target device families include iPhone and iPad.
+The app deployment target is iOS 18.4 and it supports iPhone and iPad. To run the iOS 18.4 Simulator on macOS 15, use macOS 15.2 or later with Xcode 16.3 (which provides the iOS 18.4 Simulator runtime). The project is also compatible with newer Xcode and iOS Simulator versions. Tuist 4.218.7 was used to generate the project.
 
 ## Install Tuist
 
@@ -53,9 +53,9 @@ Build the Development app for the iOS Simulator:
 
     xcodebuild -workspace merlot_tracking_app.xcworkspace -scheme Development -configuration Debug-Development -sdk iphonesimulator build
 
-Run tests on an installed simulator:
+Run tests on the iOS 18.4 Simulator (for example, iPhone 16):
 
-    xcodebuild -workspace merlot_tracking_app.xcworkspace -scheme Development -destination 'platform=iOS Simulator,name=iPhone 11 Pro,OS=26.3.1' test
+    xcodebuild -workspace merlot_tracking_app.xcworkspace -scheme Development -destination 'platform=iOS Simulator,name=iPhone 16,OS=18.4' test
 
 Run the complete test suite across the configured iPad/iPhone matrix (available simulators run automatically; missing models are reported and skipped):
 
@@ -131,7 +131,7 @@ The XCTest UI targets cover the authentication screen, app launch, launch perfor
 
 Run just the unit test target with:
 
-    xcodebuild -workspace merlot_tracking_app.xcworkspace -scheme Development -destination 'platform=iOS Simulator,name=iPhone 11 Pro,OS=26.3.1' -only-testing:merlot_tracking_appTests test
+    xcodebuild -workspace merlot_tracking_app.xcworkspace -scheme Development -destination 'platform=iOS Simulator,name=iPhone 16,OS=18.4' -only-testing:merlot_tracking_appTests test
 
 ## Screenshots
 
