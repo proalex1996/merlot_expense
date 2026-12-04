@@ -134,7 +134,3 @@ These screenshots were captured from the current app on the iPhone 11 Pro Simula
 ### Category management
 
 ![Built-in and custom categories](Screenshots/categories.png)
-
-## Assignment submission
-
-The repository is local and currently has no Git remote configured. Configure the destination GitHub remote and push the source before submitting the assignment.

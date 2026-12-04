@@ -4,6 +4,7 @@ Tuist/.build/
 Tuist/Dependencies/
 *.xcodeproj/
 *.xcworkspace/
+.package.resolved
 
 ### Xcode user data ###
 xcuserdata/
