@@ -8,6 +8,24 @@ The assignment does not require a deployed backend. Authentication, expenses, an
 
 The current project was generated and tested with Xcode 26.3, Tuist 4.218.7, and the iOS 26.3.1 Simulator runtime. The project deployment target is iOS 26.2 and the target device families include iPhone and iPad.
 
+## Install Tuist
+
+Tuist is required to generate the Xcode workspace and project from `Project.swift` and `Workspace.swift`. macOS users can install the verified Tuist major version with Homebrew:
+
+    brew install tuist
+
+Verify the installation and version:
+
+    tuist version
+
+The project was verified with Tuist 4.218.7. If Homebrew installs a newer compatible 4.x release, that version can be used. From the repository root, generate the workspace with:
+
+    tuist generate --no-open
+
+Then open the generated workspace:
+
+    open merlot_tracking_app.xcworkspace
+
 ## Run the app
 
 From the repository root:
