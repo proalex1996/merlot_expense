@@ -125,17 +125,44 @@ AppContainer and AppCoordinator are in Application/Composition. The app target d
 
 ## Tests
 
-The unit test target uses Swift Testing. Its 14 tests cover VND parsing and formatting, expense validation and persistence, authentication session state, date filtering, category validation, category rename/delete behavior, and concurrent category creation.
+The unit test target uses Swift Testing. Its 15 tests cover VND parsing and formatting, expense validation and persistence, authentication registration/session state, date-filter date windows, category validation and CRUD behavior, and concurrent category creation.
 
-The XCTest UI targets cover the authentication screen, app launch, launch performance, launch screenshots, portrait/landscape, and light/dark configurations. The unit tests cover expense/category persistence and validation, authentication session state, and concurrent category writes.
+The XCTest UI targets verify the authentication screen and app launch, measure launch performance, and exercise launch configurations for portrait/landscape and light/dark appearance. They do not yet drive the app through its main expense or category workflows.
 
 Run just the unit test target with:
 
     xcodebuild -workspace merlot_tracking_app.xcworkspace -scheme Development -destination 'platform=iOS Simulator,name=iPhone 16,OS=18.4' -only-testing:merlot_tracking_appTests test
 
+## Test coverage and requirement status
+
+### Latest measured line coverage
+
+Measured with Xcode code coverage enabled for the **Development** scheme on the **iPhone 11 Pro Simulator (iOS 27.2)**. Production coverage below aggregates executable lines from the app, Data, and Domain targets; test-target lines are excluded.
+
+| Production target | Covered lines | Line coverage |
+| --- | ---: | ---: |
+| App (including Presentation) | 1,774 / 3,669 | 48.35% |
+| Data | 324 / 430 | 75.35% |
+| Domain | 145 / 152 | 95.39% |
+| **Production total** | **2,243 / 4,251** | **52.76%** |
+
+### Assignment requirement review
+
+| Requirement | Current implementation | Remaining test/verification gap |
+| --- | --- | --- |
+| Email/password registration and authentication | Implemented locally; passwords use salted PBKDF2-HMAC-SHA256 hashes stored in Keychain. | Automated tests cover registration/session state, but not login success/failure end-to-end or the real Keychain store. |
+| Expense details and validation | Create/edit/delete supports title, date, amount, category, location, and notes; validation is implemented. | Add tests for location/notes length limits and UI tests proving validation feedback is visible inside the expense form. |
+| Predefined and custom categories | Implemented, including custom create/rename/delete and protection for built-in or in-use categories. | Domain/repository behavior is tested; category management UI flows are not automated. |
+| Expense list, sorting, filtering, edit, and delete | Implemented; date and category filters, search, sorting, and expense CRUD are available. | Date-window logic and repository CRUD have unit coverage; search, category filtering, sort options, and list UI actions need dedicated tests. |
+| Responsive and user-friendly interface | iPhone/iPad layouts and iPhone Duo folded/open layouts are implemented and have simulator screenshots in this README. | Add automated layout/visibility assertions across device sizes and orientations; screenshots are manual visual evidence. |
+| Testing on devices, error handling, and feedback | Validation/error handling is implemented; a multi-device test script is available at `Scripts/run-device-matrix.sh`. | The recorded coverage run used one simulator. Broader automated workflow tests and a completed full device-matrix run remain outstanding. |
+| README setup, architecture, and demo evidence | Setup/architecture instructions and screenshots are included above. | The assignment accepts screenshots instead of a demo video, so a video is not required. |
+
+**Unimplemented assignment functionality:** none identified in this source review. The assignment permits a local backend and explicitly says deployment is not required; this app currently uses local storage. The outstanding items above are test-coverage and verification gaps, not claims that those user-facing features are absent.
+
 ## Screenshots
 
-These screenshots were captured from the current app on the iPhone 11 Pro Simulator using sample local data.
+The current app was run on the iPhone 11 Pro, iPad (A16), and iPhone Duo Simulators. These screenshots show the iPhone overview with sample local expense data, the iPad (A16) authentication layout, and both folded and open iPhone Duo layouts.
 
 ### Login
 
@@ -152,3 +179,15 @@ These screenshots were captured from the current app on the iPhone 11 Pro Simula
 ### Category management
 
 ![Built-in and custom categories](Screenshots/categories.png)
+
+### iPad layout
+
+![Merlot login screen on iPad (A16)](Screenshots/ipad.png)
+
+### iPhone Duo layout
+
+The app was run on the iPhone Duo Simulator in both folded and open states. The folded state uses the outer portrait display; opening the device switches to the larger landscape display, where the overview adapts to the available width.
+
+| Folded (outer display) | Open (large display) |
+| --- | --- |
+| ![Merlot expense overview on folded iPhone Duo](Screenshots/iphone-duo-folded.png) | ![Merlot expense overview on open iPhone Duo](Screenshots/iphone-duo-open.png) |
