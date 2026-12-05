@@ -33,6 +33,40 @@ final class merlot_tracking_appUITests: XCTestCase {
     }
 
     @MainActor
+    func testExpenseFormValidationAndSave() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--ui-test-mode", "--ui-test-expenses"]
+        app.launch()
+
+        let addExpense = app.buttons["expense.add"]
+        XCTAssertTrue(addExpense.waitForExistence(timeout: 10))
+        addExpense.tap()
+
+        let saveButton = app.buttons["form.save"]
+        XCTAssertTrue(saveButton.waitForExistence(timeout: 5))
+        saveButton.tap()
+        XCTAssertTrue(app.descendants(matching: .any)["expense.formError"].waitForExistence(timeout: 3))
+
+        let titleField = app.textFields["expense.titleField"]
+        let amountField = app.textFields["expense.amountField"]
+        titleField.tap()
+        titleField.typeText("Lunch")
+        amountField.tap()
+        amountField.typeText("125000")
+        saveButton.tap()
+
+        XCTAssertTrue(app.staticTexts["Lunch"].waitForExistence(timeout: 5))
+
+        app.buttons["expense.entries"].tap()
+        XCTAssertTrue(app.navigationBars["Entries"].waitForExistence(timeout: 3))
+        app.buttons["Done"].tap()
+
+        app.buttons["expense.manageCategories"].tap()
+        XCTAssertTrue(app.navigationBars["Categories"].waitForExistence(timeout: 3))
+        app.buttons["Done"].tap()
+    }
+
+    @MainActor
     func testLaunchPerformance() throws {
         // This measures how long it takes to launch your application.
         measure(metrics: [XCTApplicationLaunchMetric()]) {

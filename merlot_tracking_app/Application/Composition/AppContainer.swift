@@ -18,12 +18,40 @@ final class AppContainer {
     private let expenseOperations = ExpenseOperationQueue()
 
     init() {
+#if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("--ui-test-mode") {
+            let suiteName = "merlot_tracking_app.ui-tests"
+            let defaults = UserDefaults(suiteName: suiteName) ?? UserDefaults()
+            defaults.removePersistentDomain(forName: suiteName)
+            authRepository = AuthRepositoryImpl(
+                credentialsStore: UITestCredentialsStore(),
+                defaults: defaults
+            )
+            expenseRepository = ExpenseRepositoryImpl(
+                dataSource: UserDefaultsExpenseDataSource(defaults: defaults)
+            )
+            categoryRepository = CategoryRepositoryImpl(
+                dataSource: UserDefaultsCategoryDataSource(defaults: defaults)
+            )
+            return
+        }
+#endif
         authRepository = AuthRepositoryImpl()
         expenseRepository = ExpenseRepositoryImpl()
         categoryRepository = CategoryRepositoryImpl()
     }
 
     func prepareForLaunch() async {
+#if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("--ui-test-expenses") {
+            _ = try? await authRepository.register(
+                email: "ui-test@example.com",
+                password: "password123",
+                displayName: "UI Test"
+            )
+            return
+        }
+#endif
         if ProcessInfo.processInfo.arguments.contains("--ui-test-logout") {
             try? await authRepository.logout()
         }

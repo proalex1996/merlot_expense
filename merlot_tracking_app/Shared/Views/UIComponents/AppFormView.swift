@@ -48,6 +48,7 @@ struct AppFormView<Content: View>: View {
 
                 ToolbarItem(placement: .confirmationAction) {
                     Button(saveTitle, action: onSave)
+                        .accessibilityIdentifier("form.save")
                        
                 }
             }

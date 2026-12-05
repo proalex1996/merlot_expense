@@ -574,6 +574,7 @@ struct ExpenseView: View {
         }
         .buttonStyle(.plain)
         .accessibilityLabel(MerlotTrackingAppStrings.Expenses.addExpenseAccessibility)
+        .accessibilityIdentifier("expense.add")
     }
 
     private func expenseRow(_ expense: Expense) -> some View {
@@ -675,6 +676,7 @@ struct ExpenseView: View {
             Section(MerlotTrackingAppStrings.Expenses.details) {
                 if let message = presenter.errorMessage {
                     InlineErrorView(message: message)
+                        .accessibilityIdentifier("expense.formError")
                 }
 
                 TextField(MerlotTrackingAppStrings.Expenses.titleField, text: $presenter.draftTitle)

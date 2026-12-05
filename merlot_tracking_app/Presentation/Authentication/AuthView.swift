@@ -27,6 +27,7 @@ struct AuthView: View {
                                     .textInputAutocapitalization(.words)
                                     .autocorrectionDisabled()
                                     .focused($nameIsFocused)
+                                    .accessibilityIdentifier("auth.name")
                             }
                         }
 
@@ -56,6 +57,8 @@ struct AuthView: View {
                             .textContentType(presenter.mode == .login ? .password : .newPassword)
                             .textInputAutocapitalization(.never)
                             .autocorrectionDisabled()
+                            .submitLabel(.done)
+                            .onSubmit { passwordIsFocused = false }
                             .focused($passwordIsFocused)
                             .accessibilityIdentifier("auth.password")
                         }
@@ -130,6 +133,7 @@ struct AuthView: View {
             }
             .foregroundStyle(AppColors.primary)
             .disabled(presenter.isLoading)
+            .accessibilityIdentifier("auth.modeToggle")
         }
         .font(.system(size: 12))
         .multilineTextAlignment(.center)

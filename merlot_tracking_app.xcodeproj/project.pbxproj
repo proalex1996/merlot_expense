@@ -93,6 +93,7 @@
 		EC3267B0B81278E3DBB88A76 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA33831F862984A8F5D22745 /* AppColors.swift */; };
 		F065C55EC35C07BC40DA353F /* AuthRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = EED9A8C6D1B825AB9C656412 /* AuthRepositoryImpl.swift */; };
 		F783E20F2374646368D45835 /* AuthRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FF3B22BB169BDD4DDC02DE9 /* AuthRouter.swift */; };
+		F8D0AAD84EB0303466D23DC8 /* UITestCredentialsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23B7CDD974A9370F179CBBF8 /* UITestCredentialsStore.swift */; };
 		FB4EF6020FF52CEA00708D9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 995711D2DC408784398211F4 /* Assets.xcassets */; };
 		FBAE303F25EAFAAD2F056303 /* AuthInputField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CDF7AD3F03D2513E3E7EF0F /* AuthInputField.swift */; };
 		FDD716BA968C4BA7217D786D /* InlineErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBF9FA30411207FC00AF8B2F /* InlineErrorView.swift */; };
@@ -224,6 +225,7 @@
 		1BDC5175F124C382F873ACCA /* LoadingStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingStateView.swift; sourceTree = "<group>"; };
 		200BF6135D9121066F7F05CF /* CategoryMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryMapper.swift; sourceTree = "<group>"; };
 		21B69BD19999320A35A9CEB4 /* FetchExpensesUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchExpensesUseCase.swift; sourceTree = "<group>"; };
+		23B7CDD974A9370F179CBBF8 /* UITestCredentialsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITestCredentialsStore.swift; sourceTree = "<group>"; };
 		2848BE50AF41160BBC50DE7F /* CategoryRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryRepositoryImpl.swift; sourceTree = "<group>"; };
 		2AF06CAFA61A9DA086AF7ECB /* FetchCategoriesUseCaseImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchCategoriesUseCaseImpl.swift; sourceTree = "<group>"; };
 		2F22C95E5D13D92841D122DD /* ErrorStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorStateView.swift; sourceTree = "<group>"; };
@@ -462,6 +464,7 @@
 			children = (
 				47D86EACBDC06CAABE1A5333 /* AppContainer.swift */,
 				F08491895226059D5E06744C /* AppCoordinator.swift */,
+				23B7CDD974A9370F179CBBF8 /* UITestCredentialsStore.swift */,
 			);
 			path = Composition;
 			sourceTree = "<group>";
@@ -1047,6 +1050,7 @@
 				B0DBA42DB167AB553FE8E644 /* AppRootView.swift in Sources */,
 				68B9B1CE948565F0A4089095 /* AppContainer.swift in Sources */,
 				3C525D48FC0FDE262D7CE0B0 /* AppCoordinator.swift in Sources */,
+				F8D0AAD84EB0303466D23DC8 /* UITestCredentialsStore.swift in Sources */,
 				C5DC8F530CEE128D369F7F09 /* merlot_tracking_appApp.swift in Sources */,
 				147E17A6D83BAA5D243C1E67 /* AppConfiguration.swift in Sources */,
 				EC3267B0B81278E3DBB88A76 /* AppColors.swift in Sources */,

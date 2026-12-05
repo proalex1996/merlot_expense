@@ -125,9 +125,9 @@ AppContainer and AppCoordinator are in Application/Composition. The app target d
 
 ## Tests
 
-The unit test target uses Swift Testing. Its 15 tests cover VND parsing and formatting, expense validation and persistence, authentication registration/session state, date-filter date windows, category validation and CRUD behavior, and concurrent category creation.
+The unit test target uses Swift Testing. Its 26 tests cover VND parsing/formatting, expense validation and persistence (including overlong fields), authentication validation/session/hash upgrade and Keychain read/write/update, category validation/CRUD and concurrency, corrupt local data, and presenter/interactor behavior. The UI test target includes a user-facing expense flow: inline form validation, save, Entries, and Categories. Existing UI tests also cover authentication launch and app launch configurations.
 
-The XCTest UI targets verify the authentication screen and app launch, measure launch performance, and exercise launch configurations for portrait/landscape and light/dark appearance. They do not yet drive the app through its main expense or category workflows.
+The XCTest UI targets verify the authentication screen and app launch, measure launch performance, exercise portrait/landscape and light/dark launch configurations, and run an expense workflow covering inline validation, save, Entries, and opening Categories. Category mutations and full authentication submission are still not covered by UI automation.
 
 Run just the unit test target with:
 
@@ -137,25 +137,27 @@ Run just the unit test target with:
 
 ### Latest measured line coverage
 
-Measured with Xcode code coverage enabled for the **Development** scheme on the **iPhone 11 Pro Simulator (iOS 27.2)**. Production coverage below aggregates executable lines from the app, Data, and Domain targets; test-target lines are excluded.
+Measured with Xcode code coverage enabled for the **Development** scheme on the **iPhone 11 Pro Simulator (iOS 27.2)**. The full run passed all 30 test cases with zero failures; launch-configuration tests were also repeated across simulator configurations. Production coverage below aggregates executable lines from the app, Data, and Domain targets; test-target lines are excluded. The test bundles are reported separately by Xcode and are not included in the production total.
 
 | Production target | Covered lines | Line coverage |
 | --- | ---: | ---: |
-| App (including Presentation) | 1,774 / 3,669 | 48.35% |
-| Data | 324 / 430 | 75.35% |
+| App (including Presentation) | 3,002 / 3,734 | 80.40% |
+| Data | 412 / 430 | 95.81% |
 | Domain | 145 / 152 | 95.39% |
-| **Production total** | **2,243 / 4,251** | **52.76%** |
+| **Production total** | **3,559 / 4,316** | **82.46%** |
+
+Xcode additionally reports **98.31%** coverage for the unit-test target and **100%** for the UI-test target. These test-source percentages are diagnostic only, not application code coverage.
 
 ### Assignment requirement review
 
 | Requirement | Current implementation | Remaining test/verification gap |
 | --- | --- | --- |
-| Email/password registration and authentication | Implemented locally; passwords use salted PBKDF2-HMAC-SHA256 hashes stored in Keychain. | Automated tests cover registration/session state, but not login success/failure end-to-end or the real Keychain store. |
-| Expense details and validation | Create/edit/delete supports title, date, amount, category, location, and notes; validation is implemented. | Add tests for location/notes length limits and UI tests proving validation feedback is visible inside the expense form. |
-| Predefined and custom categories | Implemented, including custom create/rename/delete and protection for built-in or in-use categories. | Domain/repository behavior is tested; category management UI flows are not automated. |
-| Expense list, sorting, filtering, edit, and delete | Implemented; date and category filters, search, sorting, and expense CRUD are available. | Date-window logic and repository CRUD have unit coverage; search, category filtering, sort options, and list UI actions need dedicated tests. |
+| Email/password registration and authentication | Implemented locally; passwords use salted PBKDF2-HMAC-SHA256 hashes stored in Keychain. | Unit tests cover registration/login/session, validation, legacy hash upgrade, and Keychain add/update/read. UI automation currently verifies login screen launch rather than account submission. |
+| Expense details and validation | Create/edit/delete supports title, date, amount, category, location, and notes; validation is implemented. | Unit tests cover required fields, invalid/future amounts/date, unchanged fractional edits, and field length limits. UI test verifies required-field error is visible in form and valid expense saves. |
+| Predefined and custom categories | Implemented, including custom create/rename/delete and protection for built-in or in-use categories. | Domain, repository, and presenter create/rename/delete paths are unit-tested; UI automation opens and closes category management but does not exercise mutations. |
+| Expense list, sorting, filtering, edit, and delete | Implemented; date and category filters, search, sorting, and expense CRUD are available. | Presenter unit tests cover search across title/location/notes, category/date filters, all sort options, totals, and editing state; repository CRUD is covered. UI test opens Entries and checks the saved expense in the list. |
 | Responsive and user-friendly interface | iPhone/iPad layouts and iPhone Duo folded/open layouts are implemented and have simulator screenshots in this README. | Add automated layout/visibility assertions across device sizes and orientations; screenshots are manual visual evidence. |
-| Testing on devices, error handling, and feedback | Validation/error handling is implemented; a multi-device test script is available at `Scripts/run-device-matrix.sh`. | The recorded coverage run used one simulator. Broader automated workflow tests and a completed full device-matrix run remain outstanding. |
+| Testing on devices, error handling, and feedback | Validation/error handling is implemented; a multi-device test script is available at `Scripts/run-device-matrix.sh`. | This coverage and UI workflow run used one iPhone 11 Pro simulator. A completed full device-matrix run remains outstanding. |
 | README setup, architecture, and demo evidence | Setup/architecture instructions and screenshots are included above. | The assignment accepts screenshots instead of a demo video, so a video is not required. |
 
 **Unimplemented assignment functionality:** none identified in this source review. The assignment permits a local backend and explicitly says deployment is not required; this app currently uses local storage. The outstanding items above are test-coverage and verification gaps, not claims that those user-facing features are absent.
